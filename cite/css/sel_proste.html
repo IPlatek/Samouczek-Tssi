@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_css.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <title>Slektory proste</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Slektory proste</h1>
+            </header>
+
+            <nav>
+                <div>
+                    <ul>
+                        <li ><a href="opis.html">Opis Css</a></li>
+                        <li ><a href="unity.html">Jednostki</a></li>
+                        <li ><a href="pods_wlasciwo.html"> Podstawowe Właściwości</a></li>
+                        <li ><a href="reszt_wlasciwo.html"> Reszta właściwości</a></li>
+                        <li ><a href="background.html"> Właściwości tła</a></li>
+                        <li > <a href="budowa.html"> Właściwości odpowiedzialne za układ strony</a></li>
+                        <li class="isactive"><a href="sel_proste.html"> Selektory proste </a></li>
+                        <li><a href="rodz_sel.html"> Rodzaje selktorów </a></li>
+                        <li ><a href="position.html"> Właściwości Pozycjionowania </a></li>
+                        <li ><a href="animacjie.html"> Animacjie w Css </a></li>
+                        <li ><a href="media.html"> Responsywność </a></li>
+                        <li ><a href="prefix.html"> Prefiksy </a></li>
+                    </ul>
+                </div>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+                
+
+            <div class="block">
+                <h2>Selektor *</h2>
+                <br>
+
+                <p>
+                    Selektor <code>*</code> nazywany jest selektorem uniwersalnym.<br><br>
+
+                    Działa na wszystkie elementy na stronie internetowej.<br><br>
+
+                    Używa się go np. do resetowania stylów:
+                    <code>* { margin: 0; padding: 0; }</code><br><br>
+
+                    Jest bardzo „mocny”, dlatego używa się go ostrożnie.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Selektor znacznik</h2>
+                <br>
+
+                <p>
+                    Selektor znacznika odnosi się do konkretnego elementu HTML, np. <code>p</code>, <code>h1</code>, <code>div</code>.<br><br>
+
+                    Styluje wszystkie elementy danego typu na stronie.<br><br>
+
+                    Przykład:<br>
+                    <code>p { color: red; }</code><br><br>
+
+                    Wszystkie akapity będą miały czerwony kolor tekstu.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Selektor klasy (.klasa)</h2>
+                <br>
+
+                <p>
+                    Selektor <code>.klasa</code> styluje elementy, które mają przypisaną daną klasę.<br><br>
+
+                    Może być używany wiele razy na różnych elementach.<br><br>
+
+                    Przykład:<br>
+                    <code>.box { background-color: yellow; }</code><br><br>
+
+                    Klasy są podstawą tworzenia nowoczesnych stron, bo pozwalają grupować elementy.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Selektor ID (#id)</h2>
+                <br>
+
+                <p>
+                    Selektor <code>#id</code> styluje jeden, unikalny element na stronie.<br><br>
+
+                    ID powinno występować tylko raz w całym dokumencie HTML.<br><br>
+
+                    Przykład:<br>
+                    <code>#header { font-size: 30px; }</code><br><br>
+
+                    Używa się go np. do nagłówków, menu lub głównych sekcji strony.
+                </p>
+            </div>
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

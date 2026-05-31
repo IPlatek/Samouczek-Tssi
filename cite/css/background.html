@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_css.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <title>Właściwości tła</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Właściwości tła</h1>
+            </header>
+
+            <nav>
+                <div>
+                    <ul>
+                        <li ><a href="opis.html">Opis Css</a></li>
+                        <li ><a href="unity.html">Jednostki</a></li>
+                        <li ><a href="pods_wlasciwo.html"> Podstawowe Właściwości</a></li>
+                        <li ><a href="reszt_wlasciwo.html"> Reszta właściwości</a></li>
+                        <li class="isactive"><a href="background.html"> Właściwości tła</a></li>
+                        <li ><a href="budowa.html"> Właściwości odpowiedzialne za układ strony</a></li>
+                        <li ><a href="sel_proste.html"> Selektory proste </a></li>
+                        <li ><a href="rodz_sel.html"> Rodzaje selktorów </a></li>
+                        <li ><a href="position.html"> Właściwości Pozycjionowania </a></li>
+                        <li ><a href="animacjie.html"> Animacjie w Css </a></li>
+                        <li ><a href="media.html"> Responsywność </a></li>
+                        <li ><a href="prefix.html"> Prefiksy </a></li>
+                    </ul>
+                </div>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+
+            <div class="block" id="obrazek">
+                <h2>Właściwość background</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>background</code> jest właściwością skróconą, która pozwala ustawić kilka właściwości tła jednocześnie.<br><br>
+
+                    Za pomocą jednej deklaracji można określić między innymi:<br>
+                    - <code>background-color</code> &rarr; kolor tła<br>
+                    - <code>background-image</code> &rarr; obraz tła<br>
+                    - <code>background-repeat</code> &rarr; sposób powtarzania tła<br>
+                    - <code>background-position</code> &rarr; położenie tła<br>
+                    - <code>background-size</code> &rarr; rozmiar tła<br>
+                    - <code>background-attachment</code> &rarr; zachowanie tła podczas przewijania<br><br>
+
+                    Przykład:<br>
+                    <code>background: #60a5fa url("tiramisu.jpg") no-repeat center center;</code><br><br>
+
+                    Całe tło tego diva zostało zrobione za pomocą tej reguły.:
+                    Dzięki właściwości <code>background</code> kod jest krótszy i bardziej przejrzysty.
+
+                    <br><br>
+                </p>
+            </div>
+
+
+            <div class="block">
+                <h2>Właściwość background-color</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>background-color</code> określa kolor tła elementu.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>red</code> &rarr; kolor czerwony<br>
+                    - <code>blue</code> &rarr; kolor niebieski<br>
+                    - <code>#ffd8a8</code> &rarr; kolor zapisany w formacie HEX<br>
+                    - <code>rgb(255, 216, 168)</code> &rarr; kolor zapisany w formacie RGB<br>
+                    - <code>rgba(255, 216, 168, 0.5)</code> &rarr; kolor z przezroczystością<br>
+                    - <code>transparent</code> &rarr; przezroczyste tło
+                </p>
+            </div>
+            <div class="block">
+                <h2>Właściwość background-image</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>background-image</code> służy do ustawiania obrazu tła.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>url("obraz.jpg")</code><br>
+                    - <code>none</code><br><br>
+
+                    Często używana razem z:<br>
+                    - <code>background-size</code><br>
+                    - <code>background-position</code><br>
+                    - <code>background-repeat</code>
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość background-repeat</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>background-repeat</code> określa sposób powtarzania obrazu tła.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>repeat</code> &rarr; powtarza obraz w pionie i poziomie<br>
+                    - <code>repeat-x</code> &rarr; powtarza obraz tylko w poziomie<br>
+                    - <code>repeat-y</code> &rarr; powtarza obraz tylko w pionie<br>
+                    - <code>no-repeat</code> &rarr; nie powtarza obrazu
+                </p>
+            </div>
+
+
+            <div class="block">
+                <h2>Właściwość background-attachment</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>background-attachment</code> określa zachowanie tła podczas przewijania strony.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>scroll</code> &rarr; tło przewija się razem ze stroną<br>
+                    - <code>fixed</code> &rarr; tło pozostaje nieruchome<br>
+                    - <code>local</code> &rarr; tło przewija się wraz z zawartością elementu
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość background-position</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>background-position</code> określa położenie obrazu tła.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>left top</code> &rarr; lewy górny róg<br>
+                    - <code>center</code> &rarr; środek elementu<br>
+                    - <code>right top</code> &rarr; prawy górny róg<br>
+                    - <code>left bottom</code> &rarr; lewy dolny róg<br>
+                    - <code>right bottom</code> &rarr; prawy dolny róg<br>
+                    - <code>50% 50%</code> &rarr; pozycja procentowa<br>
+                    - <code>100px 50px</code> &rarr; pozycja podana w jednostkach
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość background-size</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>background-size</code> określa rozmiar obrazu tła.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>auto</code> &rarr; domyślny rozmiar obrazu<br>
+                    - <code>cover</code> &rarr; obraz wypełnia cały element<br>
+                    - <code>contain</code> &rarr; cały obraz jest widoczny wewnątrz elementu<br>
+                    - <code>100% 100%</code> &rarr; rozciąga obraz na całą szerokość i wysokość elementu<br>
+                    - <code>300px 200px</code> &rarr; własny rozmiar obrazu podany w jednostkach
+                </p>
+            </div>
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

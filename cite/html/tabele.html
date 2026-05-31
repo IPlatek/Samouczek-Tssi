@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_html.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_html.png">
+  <title>Tabele</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Tabele</h1>
+            </header>
+
+            <nav>
+                <ul>
+                    <li><a href="opis.html">Opis Html 5</a></li>
+                    <li> <a href="dodatki.html"> Dodatkowe informacjie </a></li>
+                    <li> <a href="strona.html"> Podstawowy plik html </a></li>
+                    <li> <a href="encje.html"> Encje </a></li>
+                    <li> <a href="pod_znaki.html"> Podstawowe znaczniki </a></li>
+                    <li> <a href="listy.html"> Listy </a></li>
+                    <li  class="isactive"> <a href="tabele.html"> Tabele </a></li>
+                    <li> <a href="a.html"> Hiperłącza</a></li>
+                    <li> <a href="map.html"> Mapa odsyłaczy</a></li>
+                    <li> <a href="strkt.html"> Znaczniki odpowiedzilane za strukture strony</a></li>
+                    <li> <a href="head.html"> Znaczniki umieszczane w headzie </a></li>
+                    <li> <a href="svg.html"> Obrazki wektorowe w html </a></li>
+                    <li> <a href="media.html"> Media </a></li>
+                    <li> <a href="form.html"> Formularze </a></li>
+                    <li> <a href="input.html"> Input </a></li>
+                    <li> <a href="dod_form.html"> Dodatkowe elementy formularzy </a></li>
+
+                </ul>
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+                
+            </nav>
+
+            <div class="content">
+                
+                <div class="block">
+                    <h2>Tabele w HTML</h2>
+                    <br>
+
+                    <p>
+                        Tabele w HTML służą do przedstawiania danych w formie wierszy i kolumn.<br><br>
+
+                        Dzięki nim można w przejrzysty sposób uporządkować informacje, np. dane uczniów, cenniki czy harmonogramy.<br><br>
+
+                        Tabela składa się z różnych znaczników, takich jak &lt;table&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;, &lt;caption&gt; oraz atrybutów takich jak colspan i rowspan.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;table&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;table&gt; służy do tworzenia całej tabeli.<br><br>
+
+                        Jest to kontener, w którym znajdują się wszystkie wiersze, kolumny i dane tabeli.<br><br>
+
+                        Bez niego nie można zbudować struktury tabeli w HTML.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;tr&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;tr&gt; (table row) służy do tworzenia wiersza w tabeli.<br><br>
+
+                        Każdy wiersz tabeli musi znajdować się wewnątrz &lt;table&gt;.<br><br>
+
+                        Wewnątrz &lt;tr&gt; umieszcza się komórki &lt;td&gt; lub nagłówki &lt;th&gt;.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;td&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;td&gt; (table data) służy do tworzenia zwykłej komórki w tabeli.<br><br>
+
+                        Zawiera dane, które są wyświetlane w poszczególnych kolumnach.<br><br>
+
+                        Może być używany w każdym wierszu &lt;tr&gt;.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;th&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;th&gt; (table header) służy do tworzenia nagłówków kolumn lub wierszy.<br><br>
+
+                        Tekst w &lt;th&gt; jest domyślnie pogrubiony i wyśrodkowany.<br><br>
+
+                        Używa się go do opisu danych w tabeli, np. „Imię”, „Wiek”.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;caption&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;caption&gt; służy do dodawania tytułu tabeli.<br><br>
+
+                        Wyświetla się on zazwyczaj nad tabelą i opisuje jej zawartość.<br><br>
+
+                        Każda tabela może mieć tylko jeden element &lt;caption&gt;.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Atrybut colspan</h2>
+                    <br>
+
+                    <p>
+                        Atrybut colspan służy do łączenia kilku kolumn w jednej komórce.<br><br>
+
+                        Pozwala rozciągnąć jedną komórkę na wiele kolumn w poziomie.<br><br>
+
+                        Stosuje się go w znaczniku &lt;td colspan="2"&gt; lub &lt;th colspan="2"&gt;.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Atrybut rowspan</h2>
+                    <br>
+
+                    <p>
+                        Atrybut rowspan służy do łączenia kilku wierszy w jednej komórce.<br><br>
+
+                        Pozwala rozciągnąć jedną komórkę na wiele wierszy w pionie.<br><br>
+
+                        Stosuje się go w znaczniku &lt;td rowspan="2"&gt; lub &lt;th rowspan="2"&gt;.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Przykład</h2>
+                    <br>
+
+                    <p>
+                        Przykładowy kod:
+                    </p>
+
+                    <p>
+                        <code>
+                            &lt;table&gt;<br>
+                            &nbsp;&nbsp;&lt;caption&gt;Tabela uczniów&lt;/caption&gt;<br>
+                            &nbsp;&nbsp;&lt;tr&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Imię&lt;/th&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Wiek&lt;/th&gt;<br>
+                            &nbsp;&nbsp;&lt;/tr&gt;<br>
+                            <br>
+                            &nbsp;&nbsp;&lt;tr&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&lt;td rowspan="2"&gt;Jan&lt;/td&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;15&lt;/td&gt;<br>
+                            &nbsp;&nbsp;&lt;/tr&gt;<br>
+                            <br>
+                            &nbsp;&nbsp;&lt;tr&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;16&lt;/td&gt;<br>
+                            &nbsp;&nbsp;&lt;/tr&gt;<br>
+                            <br>
+                            &nbsp;&nbsp;&lt;tr&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&lt;td colspan="2"&gt;Koniec tabeli&lt;/td&gt;<br>
+                            &nbsp;&nbsp;&lt;/tr&gt;<br>
+                            &lt;/table&gt;
+                        </code>
+                    </p>
+
+                    <br>
+
+                    <p>
+                        Jak się będzie wyświetlało:
+                    </p>
+
+                    <table>
+                        <caption><b>Tabela uczniów</b></caption>
+
+                        <tr>
+                            <th>Imię</th>
+                            <th>Wiek</th>
+                        </tr>
+
+                        <tr>
+                            <td rowspan="2">Jan</td>
+                            <td>15</td>
+                        </tr>
+
+                        <tr>
+                            <td>16</td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="2">Koniec tabeli</td>
+                        </tr>
+                    </table>
+                </div>
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_css.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <title>Właściwości Pozycjionowania</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Właściwości Pozycjionowania</h1>
+            </header>
+
+            <nav>
+                <div>
+                    <ul>
+                        <li ><a href="opis.html">Opis Css</a></li>
+                        <li ><a href="unity.html">Jednostki</a></li>
+                        <li ><a href="pods_wlasciwo.html"> Podstawowe Właściwości</a></li>
+                        <li ><a href="reszt_wlasciwo.html"> Reszta właściwości</a></li>
+                        <li ><a href="background.html"> Właściwości tła</a></li>
+                        <li > <a href="budowa.html"> Właściwości odpowiedzialne za układ strony</a></li>
+                        <li ><a href="sel_proste.html"> Selektory proste </a></li>
+                        <li ><a href="rodz_sel.html"> Rodzaje selktorów </a></li>
+                        <li class="isactive"><a href="position.html"> Właściwości Pozycjionowania </a></li>
+                        <li ><a href="animacjie.html"> Animacjie w Css </a></li>
+                        <li ><a href="media.html"> Responsywność </a></li>
+                        <li ><a href="prefix.html"> Prefiksy </a></li>
+                    </ul>
+                </div>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+                
+                <div class="block">
+                    <h2>Pozycjonowanie w CSS – czym jest?</h2>
+                    <br>
+
+                    <p>
+                        Pozycjonowanie w CSS określa, gdzie element ma się znajdować na stronie.<br><br>
+
+                        Dzięki właściwości <code>position</code> możemy kontrolować dokładne ułożenie elementów,<br>
+                        niezależnie od normalnego przepływu dokumentu.<br><br>
+
+                        Używane wartości: <code>static</code>, <code>relative</code>, <code>absolute</code>, <code>sticky</code> <code> fixed</code>.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>position: static</h2>
+                    <br>
+
+                    <p>
+                        <code>static</code> to domyślne ustawienie wszystkich elementów.<br><br>
+
+                        Element jest ustawiany zgodnie z normalnym przepływem strony.<br><br>
+
+                        <b>Przykład:</b><br>
+                        Czerwony kwadrat zachowuje się normalnie i stoi w miejscu jak zwykły blok.
+                    </p>
+
+                    <div id="static"></div>
+                </div>
+
+                <div class="block">
+                    <h2>position: relative</h2>
+                    <br>
+
+                    <p>
+                        <code>relative</code> oznacza pozycję względem swojego normalnego miejsca.<br><br>
+
+                        Można go przesuwać za pomocą <code>top</code>, <code>left</code>, <code>right</code>, <code>bottom</code>.<br><br>
+
+                        <b>Przykład:</b> czerwony kwadrat przesunięty w dół i w prawo.
+                    </p>
+
+                    <div  id="relative"></div>
+                    <div id="placeholder-jeden"></div>
+        
+                </div>
+
+                <div class="block">
+                    <h2>position: absolute</h2>
+                    <br>
+
+                    <p>
+                        <code>absolute</code> ustawia element względem najbliższego rodzica z pozycją inną niż static.<br><br>
+
+                        Jeśli nie ma takiego rodzica, odnosi się do całej strony.<br><br>
+
+                        <b>Przykład:</b> czerwony kwadrat w prawym górnym rogu bloku.
+                    </p>
+
+                    <div id="tlo">
+                        <div id="absolute"></div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <h2>position: sticky</h2>
+                    <br>
+
+                    <p>
+                        <code>sticky</code> działa jak połączenie <code>relative</code> i <code>fixed</code>.<br><br>
+
+                        Element „przykleja się” do określonego miejsca podczas przewijania strony.<br><br>
+
+                        <b>Przykład:</b> czerwony kwadrat zostaje na górze po przewinięciu.
+                    </p>
+
+                    <div class="tlo-dwa">
+
+                        <div class="placeholder-dwa"></div>
+
+                        <div id="sticky"></div>
+
+                        <div class="placeholder-trzy"></div>
+                    </div>
+
+
+                </div>
+
+                <div class="block">
+                    <h2>position: fixed</h2>
+                    <br>
+
+                    <p>
+                        <code>fixed</code> ustawia element na stałe w jednym miejscu ekranu.<br><br>
+
+                        Oznacza to, że element nie przewija się razem ze stroną – zawsze pozostaje widoczny.<br><br>
+
+                        Najczęściej używa się go do:<br>
+                        - menu<br>
+                        - przycisków „na górę”<br>
+                        - pasków nawigacji<br><br>
+
+                        <b>Przykład:</b> czerwony kwadrat przyklejony do lewego górnego rogu ekranu.
+                    </p>
+
+                    <div class="tlo-dwa">
+
+                        <div id="fixed"></div>
+
+                        <div class="placeholder-dwa"></div>
+                        <div class="placeholder-trzy"></div>
+
+                    </div>
+
+                </div>
+
+            
+
+                <p id="podpis" >Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

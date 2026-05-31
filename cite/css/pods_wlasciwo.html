@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_css.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <title>Podstawowe właściowści</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Podstawowe właściowści w Css</h1>
+            </header>
+
+            <nav>
+                <div>
+                    <ul>
+                        <li ><a href="opis.html">Opis Css</a></li>
+                        <li ><a href="unity.html">Jednostki</a></li>
+                        <li class="isactive"><a href="pods_wlasciwo.html"> Podstawowe Właściwości</a></li>
+                        <li ><a href="reszt_wlasciwo.html"> Reszta właściwości</a></li>
+                        <li ><a href="background.html"> Właściwości tła</a></li>
+                        <li > <a href="budowa.html"> Właściwości odpowiedzialne za układ strony</a></li>
+                        <li ><a href="sel_proste.html"> Selektory proste </a></li>
+                        <li ><a href="rodz_sel.html"> Rodzaje selktorów </a></li>
+                        <li ><a href="position.html"> Właściwości Pozycjionowania </a></li>
+                        <li ><a href="animacjie.html"> Animacjie w Css </a></li>
+                        <li ><a href="media.html"> Responsywność </a></li>
+                        <li ><a href="prefix.html"> Prefiksy </a></li>
+                    </ul>
+                </div>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+                
+            <div class="block">
+                <h2>Właściwość width</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>width</code> określa szerokość elementu.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>px</code> &rarr; np. <code>width: 300px;</code><br>
+                    - <code>%</code> &rarr; np. <code>width: 100%;</code><br>
+                    - <code>vw</code> &rarr; np. <code>width: 50vw;</code><br>
+                    - <code>auto</code> &rarr; automatyczna szerokość.<br><br>
+
+                    Istnieją również właściwości ograniczające rozmiar elementu:
+                    <code>min-width</code> oraz <code>max-width</code>.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość height</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>height</code> określa wysokość elementu.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>px</code> &rarr; np. <code>height: 200px;</code><br>
+                    - <code>%</code> &rarr; np. <code>height: 100%;</code><br>
+                    - <code>vh</code> &rarr; np. <code>height: 100vh;</code><br>
+                    - <code>auto</code> &rarr; automatyczna wysokość.<br><br>
+
+                    Istnieją również właściwości ograniczające rozmiar elementu:
+                    <code>min-height</code> oraz <code>max-height</code>.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość color</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>color</code> określa kolor tekstu.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - nazwy kolorów &rarr; np. <code>red</code>, <code>blue</code>, <code>green</code><br>
+                    - zapis HEX &rarr; np. <code>#ffffff</code><br>
+                    - zapis RGB &rarr; np. <code>rgb(255, 0, 0)</code><br>
+                    - zapis RGBA &rarr; np. <code>rgba(255, 0, 0, 0.5)</code>
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość background-color</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>background-color</code> określa kolor tła elementu.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - nazwy kolorów &rarr; np. <code>yellow</code><br>
+                    - zapis HEX &rarr; np. <code>#ffd8a8</code><br>
+                    - zapis RGB &rarr; np. <code>rgb(255, 216, 168)</code><br>
+                    - zapis RGBA &rarr; np. <code>rgba(255, 216, 168, 0.5)</code><br>
+                    - <code>transparent</code> – przezroczyste tło.<br><br>
+
+                    Właściwość <code>background-color</code> jest częścią grupy właściwości tła, do których należą również:
+                    <code>background-image</code>, <code>background-repeat</code>,
+                    <code>background-position</code> oraz <code>background-size</code>.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość padding</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>padding</code> określa wewnętrzne odstępy elementu.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>padding: 10px;</code><br>
+                    - <code>padding: 10px 20px;</code><br>
+                    - <code>padding: 10px 20px 15px 5px;</code><br>
+                    - wartości w <code>em</code>, <code>rem</code> i <code>%</code>.<br><br>
+
+                    Dodatkowo można określać odstępy dla każdej strony osobno za pomocą:
+                    <code>padding-top</code>, <code>padding-right</code>,
+                    <code>padding-bottom</code> oraz <code>padding-left</code>.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość margin</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>margin</code> określa zewnętrzne odstępy elementu.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>margin: 10px;</code><br>
+                    - <code>margin: 10px 20px;</code><br>
+                    - <code>margin: 0 auto;</code> – wyśrodkowanie elementu blokowego.<br>
+                    - wartości w <code>em</code>, <code>rem</code> i <code>%</code>.<br><br>
+
+                    Dodatkowo można określać margines dla każdej strony osobno za pomocą:
+                    <code>margin-top</code>, <code>margin-right</code>,
+                    <code>margin-bottom</code> oraz <code>margin-left</code>.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość border</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>border</code> określa obramowanie elementu.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>border: 1px solid black;</code><br>
+                    - <code>border: 2px solid #000;</code><br>
+                    - <code>border: 1px dashed gray;</code><br>
+                    - <code>border: 1px dotted black;</code><br><br>
+
+                    Najczęściej używane style obramowania:<br>
+                    - <code>solid</code> &rarr; linia ciągła<br>
+                    - <code>dashed</code> &rarr; linia kreskowana<br>
+                    - <code>dotted</code> &rarr; linia kropkowana<br>
+                    - <code>double</code> &rarr; podwójna linia<br><br>
+
+                    Dodatkowo można definiować obramowanie dla każdej strony osobno za pomocą:
+                    <code>border-top</code>, <code>border-right</code>,
+                    <code>border-bottom</code> oraz <code>border-left</code>.<br><br>
+
+                    Istnieją także bardziej szczegółowe właściwości:
+                    <code>border-width</code>, <code>border-style</code>
+                    oraz <code>border-color</code>.
+                </p>
+            </div>
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_html.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_html.png">
+  <title>Listy</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Listy</h1>
+            </header>
+
+            <nav>
+                <ul>
+                    <li><a href="opis.html">Opis Html 5</a></li>
+                    <li> <a href="dodatki.html"> Dodatkowe informacjie </a></li>
+                    <li> <a href="strona.html"> Podstawowy plik html </a></li>
+                    <li> <a href="encje.html"> Encje </a></li>
+                    <li> <a href="pod_znaki.html"> Podstawowe znaczniki </a></li>
+                    <li class="isactive" > <a href="listy.html"> Listy </a></li>
+                    <li> <a href="tabele.html"> Tabele </a></li>
+                    <li> <a href="a.html"> Hiperłącza</a></li>
+                    <li> <a href="map.html"> Mapa odsyłaczy</a></li>
+                    <li> <a href="strkt.html"> Znaczniki odpowiedzialne za strukture strony</a></li>
+                    <li> <a href="head.html"> Znaczniki umieszczane w headzie </a></li>
+                    <li> <a href="svg.html"> Obrazki wektorowe w html </a></li>
+                    <li> <a href="media.html"> Media </a></li>
+                    <li> <a href="form.html"> Formularze </a></li>
+                    <li> <a href="input.html"> Input </a></li>
+                    <li> <a href="dod_form.html"> Dodatkowe elementy formularzy </a></li>
+                </ul>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+
+            <div class="block">
+                <h2>Co to są listy w HTML?</h2>
+                <br>
+
+                <p>
+                    Listy w HTML służą do porządkowania i grupowania elementów w sposób czytelny i uporządkowany.<br><br>
+
+                    Używa się ich do prezentowania informacji w formie punktów lub numerów, co ułatwia ich odbiór.<br><br>
+
+                    Dzięki listom można lepiej strukturyzować treść strony, np. menu, instrukcje, cechy produktów czy kroki w zadaniu.<br><br>
+
+                    W HTML wyróżniamy listy uporządkowane, nieuporządkowane oraz elementy listy.<br><br>
+
+                    Do tworzenia list używa się znaczników &lt;ol&gt;, &lt;ul&gt; oraz &lt;li&gt;.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Znacznik &lt;ul&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;ul&gt; (unordered list) służy do tworzenia list nieuporządkowanych.<br><br>
+
+                    Elementy takiej listy są podstawowo wyświetlane z punktami, a ich kolejność nie ma znaczenia.<br><br>
+
+                    Stosuje się go np. do list cech, menu lub zbiorów elementów bez kolejności.<br><br>
+
+                    Przykład użycia: lista zakupów lub lista funkcji na stronie.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Znacznik &lt;ol&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;ol&gt; (ordered list) służy do tworzenia list uporządkowanych.<br><br>
+
+                    Elementy takiej listy są automatycznie numerowane przez przeglądarkę.<br><br>
+
+                    Stosuje się go wtedy, gdy kolejność elementów ma znaczenie, np. instrukcje krok po kroku.<br><br>
+
+                    Przykład: przepis kulinarny lub instrukcja instalacji programu.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Znacznik &lt;li&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;li&gt; (listed item) służy do oznaczania pojedynczego elementu listy.<br><br>
+
+                    Każdy element listy w &lt;ul&gt; lub &lt;ol&gt; musi być zapisany w &lt;li&gt;.<br><br>
+
+                    Przeglądarka wyświetla każdy &lt;li&gt; jako osobny punkt lub numer w zależności od typu listy.<br><br>
+
+                </p>
+            </div>  
+            
+            <div class="block">
+                <h2>Przykład</h2>
+                <br>
+
+                <p>
+                    Przykładowy kod:
+                </p>
+
+                <p>
+                    <code>
+                        &lt;ul&gt;<br>
+                        &nbsp;&nbsp;&lt;li&gt;Jabłko&lt;/li&gt;<br>
+                        &nbsp;&nbsp;&lt;li&gt;Banan&lt;/li&gt;<br>
+                        &nbsp;&nbsp;&lt;li&gt;Gruszka&lt;/li&gt;<br>
+                        &lt;/ul&gt;
+                    </code>
+                </p>
+
+                <br>
+
+                <p>
+                    Jak się będzie wyświetlało:
+                </p>
+
+                <ul style="list-style: disc;padding-left: 20px;">
+                    <li>Jabłko</li>
+                    <li>Banan</li>
+                    <li>Gruszka</li>
+                </ul>
+            </div>
+
+            <div class="block">
+            <h2>Listy definicyjne w HTML</h2>
+            <br>
+
+            <p>
+                Listy definicyjne w HTML służą do przedstawiania par: pojęcie – opis.<br><br>
+
+                W przeciwieństwie do list punktowanych i numerowanych, tutaj każdy element ma swoją definicję lub wyjaśnienie.<br><br>
+
+                Są często używane w słownikach, opisach terminów lub specyfikacjach technicznych.<br><br>
+
+                Do tworzenia list definicyjnych używa się znaczników &lt;dl&gt;, &lt;dt&gt; oraz &lt;dd&gt;.
+            </p>
+            </div>
+
+            <div class="block">
+                <h2>Znacznik &lt;dl&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;dl&gt; (definition list) służy do tworzenia całej listy definicyjnej.<br><br>
+
+                    Zawiera on pary pojęć i ich opisów.<br><br>
+
+                    Wewnątrz &lt;dl&gt; znajdują się znaczniki &lt;dt&gt; oraz &lt;dd&gt;.<br>
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Znacznik &lt;dt&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;dt&gt; (definition term) oznacza termin lub pojęcie w liście definicyjnej.<br><br>
+
+                    Jest to element, który później zostanie wyjaśniony.<br><br>
+
+                    Może zawierać nazwę, hasło lub zagadnienie.<br>
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Znacznik &lt;dd&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;dd&gt; (definition description) służy do opisania terminu z &lt;dt&gt;.<br><br>
+
+                    Zawiera definicję, wyjaśnienie lub szczegóły dotyczące danego pojęcia.<br><br>
+
+                    Może być jeden lub więcej opisów do jednego terminu.<br>
+                </p>
+
+            </div>
+
+            <div class="block">
+                <h2>Przykład</h2>
+                <br>
+            <div>
+                <p>
+                    Przykładowy kod:
+                </p>
+
+                <p>
+                    <code>
+                        &lt;dl&gt;<br>
+                        &nbsp;&nbsp;&lt;dt&gt;HTML&lt;/dt&gt;<br>
+                        &nbsp;&nbsp;&lt;dd&gt;Język znaczników używany do tworzenia stron internetowych.&lt;/dd&gt;<br>
+                        <br>
+                        &nbsp;&nbsp;&lt;dt&gt;CSS&lt;/dt&gt;<br>
+                        &nbsp;&nbsp;&lt;dd&gt;Język stylów używany do wyglądu stron internetowych.&lt;/dd&gt;<br>
+                        <br>
+                        &nbsp;&nbsp;&lt;dt&gt;JavaScript&lt;/dt&gt;<br>
+                        &nbsp;&nbsp;&lt;dd&gt;Język programowania używany do interakcji na stronach.&lt;/dd&gt;<br>
+                        &lt;/dl&gt;
+                    </code>
+                </p>
+
+                <br>
+
+                <p>
+                    Jak się będzie wyświetlało:
+                </p>
+
+                <dl>
+                    <dt><b>HTML</b></dt>
+                    <dd>Język znaczników używany do tworzenia stron internetowych.</dd>
+
+                    <dt><b>CSS</b></dt>
+                    <dd>Język stylów używany do wyglądu stron internetowych.</dd>
+
+                    <dt><b>JavaScript</b></dt>
+                    <dd>Język programowania używany do interakcji na stronach.</dd>
+                </dl>
+            </div>
+            </div>
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

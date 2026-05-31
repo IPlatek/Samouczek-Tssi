@@ -1,0 +1,383 @@
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            font-family: 'Inter', sans-serif;
+            background-color: #ffd8a8;
+        }
+
+        header{
+            position: fixed;
+            top: 0;
+            left: 0px;
+
+            width: 100%;
+            height: 70px;
+
+            display: flex;
+            align-items: center;
+
+            background-color: #ffb86b;
+            z-index: 1000;
+            display: flex;
+        }
+
+        header h1{
+            flex: 1;
+            text-align: center;
+
+            font-size: 28px;
+            color: #7c2d12;
+            margin-right: 70px;
+        }
+
+        nav{
+            position: fixed;
+            top: 70px;
+            left: 0;
+
+            width: 250px;
+            height: calc(100vh - 70px);
+
+            background-color: #ffb86b;
+            padding: 15px;
+
+            transition: 0.3s ease;
+            overflow-x: hidden;
+            overflow-y: auto;
+
+            
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s ease;
+            flex-direction: column;
+
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+
+
+
+        a{
+            color: black;
+            text-decoration: none;
+        }
+        nav ul{
+            list-style: none;
+            flex: 1;
+        }
+        nav ul li, nav ul summary {
+            font-size: large;
+            padding-bottom: 5px;
+        }
+        nav ul li:first-child {
+        margin-top: 5px;
+        }
+        
+        nav ul li {
+            margin-top: 8px;
+            background: rgba(124, 45, 18, 0.15);
+            border-radius: 12px;
+            border: 1px solid rgba(124, 45, 18, 0.2);
+            transition: 0.25s ease;
+            cursor: pointer;
+        }
+        nav ul li a{
+            padding: 12px 14px;
+        }
+        nav ul li:hover {
+            background: #7c2d12;
+            transform: translateX(5px);
+        }
+
+        nav li:hover a {
+            color: white;
+        }
+        nav ul li a{
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+        summary{
+            font-size: large;
+            list-style: none;
+            cursor: pointer;
+        }
+        details ul {
+            padding-left: 15px;
+        }
+        .menu-btn{
+
+            width: 250px;
+            height: 70px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 28px;
+            cursor: pointer;
+            background-color: #ffb86b;
+
+        }
+
+
+        /* schowany przycisk checkboxa */
+        #menu-toggle{
+            display: none;
+        }
+
+        #menu-toggle:not(:checked) ~ nav{
+            width: 250px;
+            padding: 15px;
+        }
+
+        #menu-toggle:not(:checked) ~ nav + .content{
+            margin-left: 250px;
+        }
+
+        #menu-toggle:checked ~ nav{
+            width: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        #menu-toggle:checked ~ nav + .content{
+            margin-left: 0;
+        }
+ 
+
+        .menu-btn:hover{
+            color: black;
+        }
+
+        .content{
+            margin-top: 55px;
+            margin-left: 250px;
+            padding: 20px;
+            transition: 0.3s ease;
+            overflow-x: hidden;
+        }
+
+        .body{
+            padding: 0px;
+        }
+
+        .block{
+            background-color: rgba(255, 255, 255, 0.5);
+            padding: 15px;
+            border-radius: 10px;
+            display: block;
+            white-space: normal;
+            margin-top: 15px;
+
+        }
+
+        .block p {
+            line-height: 1.3;
+        }
+
+        .block h2 {
+            font-size: 1.5em;
+        }
+
+        #podpis{
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        .isactive {
+            background: #7c2d12;
+            font-weight: bold;
+        }
+
+        .isactive a {
+            color: white;
+        }
+
+        .main_web{
+            flex-shrink: 0;
+            margin-top: auto;
+            position: sticky;
+            bottom: -15px;
+
+            padding-top: 15px;
+            border-top: 2px solid rgba(0,0,0,0.2);
+
+            text-align: center;
+            font-weight: bold;
+            background-color: #ffb86b;
+
+            cursor: pointer;
+
+            border-top: 2px solid rgba(0,0,0,0.2);
+        }
+        .main_web a {
+            background: none;
+            border: none;
+            padding: 0px 0 0 0;
+            margin-top: 0 px;
+            position: relative;
+            font-size: 25px;
+            z-index: 1000;
+            font-weight: bold;
+            width: 100%;
+            height: 100%;
+            margin-top: 10px;
+            display: block;
+            padding: 20px;
+            padding-top: 0px;
+        }
+
+        .main_web a:hover {
+            background: transparent;
+            transform: none;
+        }
+
+        .main_web:hover a {
+            color: black;
+        }
+
+        @media (max-width: 700px){
+
+            h1{
+                color: white;
+                font-size: 20px;
+            }
+
+            nav{
+                font-size: small;
+                width: 150px;
+                top:50px;
+            }
+
+            .content{
+                margin-left: 150px;
+                max-width: 100%;
+                margin-top: 50px;
+                font-size: small;
+            }
+
+            .menu-btn {
+                width: 150px;
+                height: 50px;
+            }
+            header{
+                height: 50px;
+                font-size: 20px;
+            }
+            nav{
+                width: 100%;
+                height: calc(100dvh - 135px);
+                top: 135px;
+                left: 0;
+                position: fixed;
+                overflow: hidden;
+                overflow-y: scroll;
+                z-index: 999;
+            }
+
+            .content{
+                margin-left: 0;
+                margin-top: 115px;
+            }
+
+            /* domyślnie menu schowane */
+            #menu-toggle:not(:checked) ~ nav{
+                width: 0;
+                padding: 0;
+                overflow: hidden;
+            }
+
+            #menu-toggle:not(:checked) ~ nav + .content{
+                margin-left: 0;
+                width: 100%;
+            }
+
+            /* kliknięci3e i  menu otwarte */
+            #menu-toggle:checked ~ nav{
+                width: 100%;
+                padding: 15px;
+                overflow-y: scroll;
+
+            }
+
+            #menu-toggle:checked ~ nav + .content{
+                margin-left: 0;
+                width: 100%;
+            }
+
+            .menu-btn{
+                width: 150px;
+                height: 135px;
+            }
+
+            header{
+                height: 135px;
+            }
+
+            .click{
+                display: block;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0,0,0,0.3);
+                z-index: 998;
+            }
+
+
+    }
+        #mapa{
+            padding-top: 10px;
+        }
+        #map-mniej{
+            padding-top: 10px;
+            width: 90%;
+            height: auto;
+        }
+        .block figure{
+            text-align: center;
+            
+        }
+        .block figcaption{
+            padding-top: 5px;
+        }
+
+        #mniejszy-tekst{
+            display: none;
+        }
+        #mniejsze{
+            display: none;
+        }
+        #komputer {
+            height: 500px;
+            width: 900px;
+            height: auto;
+            background-color: rgb(193, 193, 193);
+        }
+        @media (max-width: 1235px){
+            #komputer{
+                display: none;
+            }
+            #mniejsze{
+                display: block;
+            }
+            #mniejszy-tekst{
+                display: block;
+            }
+            #komputer-tekst{
+                display: none;
+            }
+        }
+        @media (max-width: 1485px) {
+                .block #mapa{
+                    display: none;
+                }
+            }
+        /* dodaj powró na strone główną na dole dokocz i pozminiaj na telefonie ewetualnie */

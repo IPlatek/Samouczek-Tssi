@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_css.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <title>Prefiksy</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Prefiksy </h1>
+            </header>
+
+            <nav>
+                <div>
+                    <ul>
+                        <li ><a href="opis.html">Opis Css</a></li>
+                        <li ><a href="unity.html">Jednostki</a></li>
+                        <li ><a href="pods_wlasciwo.html"> Podstawowe Właściwości</a></li>
+                        <li ><a href="reszt_wlasciwo.html"> Reszta właściwości</a></li>
+                        <li ><a href="background.html"> Właściwości tła</a></li>
+                        <li ><a href="budowa.html"> Właściwości odpowiedzialne za układ strony</a></li>
+                        <li ><a href="sel_proste.html"> Selektory proste </a></li>
+                        <li ><a href="rodz_sel.html"> Rodzaje selktorów </a></li>
+                        <li ><a href="position.html"> Właściwości Pozycjionowania </a></li>
+                        <li ><a href="animacjie.html"> Animacjie w Css </a></li>
+                        <li ><a href="media.html"> Responsywność </a></li>
+                        <li class="isactive"><a href="prefix.html"> Prefiksy </a></li>
+                    </ul>
+                </div>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+
+            <div class="block">
+                <h2>Prefiksy CSS (vendor prefixes)</h2>
+                <br>
+
+                <p>
+                    Prefiksy CSS to specjalne przedrostki dodawane do właściwości, które były kiedyś eksperymentalne i różnie wspierane przez przeglądarki.<br><br>
+
+                    Dzięki nim ta sama właściwość mogła działać w różnych silnikach przeglądarek.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Najczęściej używane prefiksy</h2>
+                <br>
+
+                <p>
+                    - <code>-webkit-</code> &rarr; Chrome, Safari, nowe Edge<br>
+                    - <code>-moz-</code> &rarr; Firefox<br>
+                    - <code>-ms-</code> &rarr; stare Edge / Internet Explorer<br>
+                    - <code>-o-</code> &rarr; stare Opera
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Przykład użycia (transform)</h2>
+                <br>
+
+                <p>
+                    Prefiksy były często używane przy <code>transform</code>, zanim stał się standardem:<br><br>
+
+                    <code>
+                    -webkit-transform: rotate(45deg);<br>
+                    -moz-transform: rotate(45deg);<br>
+                    -ms-transform: rotate(45deg);<br>
+                    transform: rotate(45deg);
+                    </code>
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Przykład użycia (animation)</h2>
+                <br>
+
+                <p>
+                    Tak samo było z animacjami:<br><br>
+
+                    <code>
+                    -webkit-animation: slide 2s ease-in-out;<br>
+                    -moz-animation: slide 2s ease-in-out;<br>
+                    animation: slide 2s ease-in-out;
+                    </code>
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Czy nadal się ich używa?</h2>
+                <br>
+
+                <p>
+                    Obecnie większość nowoczesnych przeglądarek nie wymaga już prefiksów dla podstawowych właściwości.<br><br>
+
+                    Nadal mogą się pojawiać w bardzo nowych lub specjalnych funkcjach, ale w standardowym CSS zwykle nie są już potrzebne.
+                </p>
+            </div>
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

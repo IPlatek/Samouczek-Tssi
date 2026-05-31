@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_css.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <title>Opis Css</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>O Css</h1>
+            </header>
+
+            <nav>
+                <div>
+                    <ul>
+                        <li class="isactive"><a href="opis.html">Opis Css</a></li>
+                        <li ><a href="unity.html">Jednostki</a></li>
+                        <li ><a href="pods_wlasciwo.html"> Podstawowe Właściwości</a></li>
+                        <li ><a href="reszt_wlasciwo.html"> Reszta właściwości</a></li>
+                        <li ><a href="background.html"> Właściwości tła</a></li>
+                        <li ><a href="budowa.html"> Właściwości odpowiedzialne za układ strony</a></li>
+                        <li ><a href="sel_proste.html"> Selektory proste </a></li>
+                        <li ><a href="rodz_sel.html"> Rodzaje selktorów </a></li>
+                        <li ><a href="position.html"> Właściwości Pozycjionowania </a></li>
+                        <li ><a href="animacjie.html"> Animacjie w Css </a></li>
+                        <li ><a href="media.html"> Responsywność </a></li>
+                        <li ><a href="prefix.html"> Prefiksy </a></li>
+
+                    </ul>
+                </div>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+                <div class="block">
+                    <h2>Co to jest CSS?</h2>
+                    <br>
+                    <p>
+                        CSS (Cascading Style Sheets) to język służący do opisywania wyglądu stron internetowych.<br><br>
+
+                        CSS odpowiada za stylizację elementów HTML, czyli m.in. kolory, czcionki, odstępy, układ strony oraz animacje.<br><br>
+
+                        Dzięki CSS można oddzielić strukturę strony (HTML) od jej wyglądu, co ułatwia tworzenie i zarządzanie stronami internetowymi.<br><br>
+
+                        CSS działa kaskadowo, co oznacza, że style mogą się nadpisywać według określonych zasad.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Historia CSS</h2>
+                    <br>
+                    <p>
+                        CSS został zaproponowany w 1994 roku przez Håkona Wium Lie, a rozwijany był przez organizację W3C (World Wide Web Consortium).<br><br>
+
+                        Pierwsza oficjalna wersja CSS1 została opublikowana w 1996 roku i umożliwiała podstawowe formatowanie stron internetowych.<br><br>
+
+                        Następnie powstał CSS2, który wprowadził m.in. pozycjonowanie elementów i bardziej zaawansowane możliwości layoutu.<br><br>
+
+                        Obecnie używany jest CSS3, który jest rozwijany modułowo i zawiera m.in. animacje, cienie, gradienty oraz responsywność.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Jak działa CSS?</h2>
+                    <br>
+                    <p>
+                        CSS składa się z reguł stylu, które określają jak elementy HTML mają wyglądać.<br><br>
+
+                        Każda reguła CSS składa się z selektora oraz deklaracji stylu.<br><br>
+
+                        Selektor wskazuje, do którego elementu HTML odnoszą się style, a deklaracja określa wygląd tego elementu.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Reguła CSS</h2>
+                    <br>
+                    <p>
+                        Reguła CSS to cały zapis stylu, który określa wygląd elementu HTML.<br><br>
+
+                        Składa się ona z selektora oraz bloku deklaracji ujętego w klamry { }.<br><br>
+
+                        Przykład reguły:<br><br>
+
+                        <code>p { color: red; font-size: 16px; }</code>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Deklaracja CSS</h2>
+                    <br>
+                    <p>
+                        Deklaracja CSS to pojedyncza instrukcja wewnątrz reguły stylu.<br><br>
+
+                        Składa się z właściwości oraz wartości oddzielonych dwukropkiem.<br><br>
+
+                        Przykład deklaracji:<br><br>
+
+                        <code>color: blue;</code><br>
+                        <code>font-size: 20px;</code>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Selektor, właściwość i wartość</h2>
+                    <br>
+                    <p>
+                        Selektor wskazuje element HTML, który chcemy stylizować (np. p, h1, .class, #id).<br><br>
+
+                        Właściwość określa, co chcemy zmienić, np. kolor, rozmiar czcionki czy margines.<br><br>
+
+                        Wartość określa konkretną zmianę, np. red, 20px, 10px.<br><br>
+
+                        Przykład:<br>
+                        <code>h1 { color: green; }</code>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Hierarchia stylów CSS</h2>
+                    <br>
+                    <p>
+                        W CSS obowiązuje hierarchia (kaskadowość), która określa które style są ważniejsze.<br><br>
+
+                        1. Styl lokalny (inline, w atrybucie style).<br>
+                        2. Wewnętrzny arkusz stylów (&lt;style&gt; w HTML).<br>
+                        3. Zewnętrzny arkusz stylów (plik .css).<br>
+                        4. Domyślne ustawienia przeglądarki.<br><br>
+
+                        Dodatkowo ważna jest specyficzność selektorów – np. ID ma większą wagę niż klasa.<br><br>
+
+                        Na końcu można użyć <code>!important</code>, które nadpisuje inne style.
+                    </p>
+                </div>
+
+                <div class="block">
+                <h2>Gdzie można dodać CSS?</h2>
+                <br>
+
+                <p>
+                    CSS można dodawać na kilka sposobów:<br><br>
+
+                    1. Styl lokalny – bezpośrednio w znaczniku HTML w atrybucie <code>style=""</code>.<br><br>
+
+                    2. Wewnętrzny arkusz stylów – w znaczniku <code>&lt;style&gt;</code> umieszczonym w sekcji <code>&lt;head&gt;</code> dokumentu HTML.<br><br>
+
+                    3. Zewnętrzny arkusz stylów – osobny plik CSS podłączany w HTML za pomocą znacznika:<br>
+                    <code>&lt;link rel="stylesheet" href="style.css"&gt;</code><br><br>
+
+                    4. Import arkusza stylów – użycie reguły <code>@import</code> wewnątrz pliku CSS.
+                </p>
+            </div>
+
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_css.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <title>Rodzaje selktorów </title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Rodzaje selktorów</h1>
+            </header>
+
+            <nav>
+                <div>
+                    <ul>
+                        <li ><a href="opis.html">Opis Css</a></li>
+                        <li ><a href="unity.html">Jednostki</a></li>
+                        <li ><a href="pods_wlasciwo.html"> Podstawowe Właściwości</a></li>
+                        <li ><a href="reszt_wlasciwo.html"> Reszta właściwości</a></li>
+                        <li ><a href="background.html"> Właściwości tła</a></li>
+                        <li > <a href="budowa.html"> Właściwości odpowiedzialne za układ strony</a></li>
+                        <li ><a href="sel_proste.html"> Selektory proste </a></li>
+                        <li class="isactive"><a href="rodz_sel.html"> Rodzaje selktorów </a></li>
+                        <li ><a href="position.html"> Właściwości Pozycjionowania </a></li>
+                        <li ><a href="animacjie.html"> Animacjie w Css </a></li>
+                        <li ><a href="media.html"> Responsywność </a></li>
+                        <li ><a href="prefix.html"> Prefiksy </a></li>
+                    </ul>
+                </div>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+
+                <div class="block">
+                    <h2>Selektory kombinatorów w CSS</h2>
+                    <br>
+
+                    <p>
+                        Selektory kombinatorów pozwalają wybierać elementy w zależności od ich relacji w strukturze HTML (rodzic, dziecko, sąsiad, potomek).<br><br>
+
+                        Dzięki nim można precyzyjnie sterować wyglądem elementów bez dodawania klas do każdego z nich.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>1. Selektor potomka</b><br>
+                        Wybiera elementy znajdujące się wewnątrz innego elementu:<br><br>
+
+                        <code>div p { color: green; }</code><br><br>
+
+                        Przykład: wszystkie paragrafy w div będą zielone.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>2. Selektor bezpośredniego potomka</b><br>
+                        Wybiera tylko bezpośrednie dzieci elementu:<br><br>
+
+                        <code>div > p { font-weight: bold; }</code><br><br>
+
+                        Przykład: tylko bezpośrednie paragrafy w div będą pogrubione.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>3. Selektor sąsiada (adjacent sibling)</b><br>
+                        Wybiera element znajdujący się bezpośrednio po innym:<br><br>
+
+                        <code>h1 + p { font-style: italic; }</code><br><br>
+
+                        Przykład: pierwszy paragraf po h1 będzie pochylony.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>4. Selektor rodzeństwa (general sibling)</b><br>
+                        Wybiera wszystkie elementy po danym elemencie na tym samym poziomie:<br><br>
+
+                        <code>h1 ~ p { color: purple; }</code><br><br>
+
+                        Przykład: wszystkie paragrafy po h1 będą fioletowe.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>Podsumowanie</b><br>
+                        Selektory kombinatorów pozwalają sterować relacjami między elementami w DOM.<br>
+                        Są bardzo ważne przy budowaniu struktury strony bez nadmiaru klas.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Selektory pseudo-klas w CSS</h2>
+                    <br>
+
+                    <p>
+                        Selektory pseudo-klas pozwalają wybierać elementy w zależności od ich stanu, pozycji lub interakcji użytkownika.<br><br>
+
+                        Dzięki nim można tworzyć dynamiczne efekty bez JavaScript.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>:hover</b><br>
+                        <code>a:hover { color: red; }</code><br>
+                        Link zmienia kolor po najechaniu.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>:first-child</b><br>
+                        <code>li:first-child { font-weight: bold; }</code><br>
+                        Pierwszy element listy jest pogrubiony.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>:last-child</b><br>
+                        <code>li:last-child { color: blue; }</code><br>
+                        Ostatni element listy jest niebieski.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>:nth-child(n)</b><br>
+                        <code>li:nth-child(2) { background: yellow; }</code><br>
+                        Drugi element ma żółte tło.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>:checked</b><br>
+                        <code>input:checked { border: 2px solid green; }</code><br>
+                        Zaznaczone pola mają zieloną ramkę.
+                    </p>
+
+                    <br>
+                    <p>
+                        <b>Podsumowanie</b><br>
+                        Pseudo-klasy reagują na stan elementów i interakcję użytkownika.
+                    </p>
+                </div>
+
+            <div class="block">
+                <h2>Selektory pseudo-elementów w CSS</h2>
+                <br>
+
+                <p>
+                    Pseudo-elementy pozwalają stylizować część elementu lub dodawać nową treść bez HTML.
+                </p>
+
+                <br>
+                <p>
+                    <b>::before</b><br>
+                    <code>p::before { content: "→ "; }</code><br>
+                    Dodaje element przed tekstem.
+                </p>
+
+                <br>
+                <p>
+                    <b>::after</b><br>
+                    <code>p::after { content: "!"; }</code><br>
+                    Dodaje element po tekście.
+                </p>
+
+                <br>
+                <p>
+                    <b>::first-letter</b><br>
+                    <code>p::first-letter { font-size: 200%; }</code><br>
+                    Styluje pierwszą literę.
+                </p>
+
+                <br>
+                <p>
+                    <b>::first-line</b><br>
+                    <code>p::first-line { font-style: italic; }</code><br>
+                    Styluje pierwszą linię tekstu.
+                </p>
+
+                <br>
+                <p>
+                    <b>Podsumowanie</b><br>
+                    Pseudo-elementy pozwalają dodawać i stylizować fragmenty elementów bez zmiany HTML.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Selektory atrybutów w CSS</h2>
+                <br>
+
+                <p>
+                    Selektory atrybutów pozwalają wybierać elementy na podstawie ich atrybutów HTML.
+                </p>
+
+                <br>
+                <p>
+                    <b>[atrybut]</b><br>
+                    <code>a[href] { color: blue; }</code><br>
+                    Wszystkie linki z href.
+                </p>
+
+                <br>
+                <p>
+                    <b>[atrybut="wartość"]</b><br>
+                    <code>input[type="text"]</code><br>
+                    Dokładna wartość atrybutu.
+                </p>
+
+                <br>
+                <p>
+                    <b>[atrybut~="wartość"]</b><br>
+                    <code>[class~="ważne"]</code><br>
+                    Zawiera słowo w atrybucie.
+                </p>
+
+                <br>
+                <p>
+                    <b>[atrybut^="wartość"]</b><br>
+                    <code>a[href^="https"]</code><br>
+                    Zaczyna się od wartości.
+                </p>
+
+                <br>
+                <p>
+                    <b>[atrybut$="wartość"]</b><br>
+                    <code>a[href$=".pdf"]</code><br>
+                    Kończy się na wartość.
+                </p>
+
+                <br>
+                <p>
+                    <b>[atrybut*="wartość"]</b><br>
+                    <code>a[href*="blog"]</code><br>
+                    Zawiera fragment tekstu.
+                </p>
+
+                <br>
+                <p>
+                    <b>Podsumowanie</b><br>
+                    Selektory atrybutów pozwalają precyzyjnie wybierać elementy bez klas.
+                </p>
+            </div>
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

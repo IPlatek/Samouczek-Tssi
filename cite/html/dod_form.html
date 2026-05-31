@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_html.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_html.png">
+  <title>Dodatkowe znaczniki używane w formularzach</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Dodatkowe znaczniki używane w formularzach</h1>
+            </header>
+
+            <nav>
+                <ul>
+                    <li ><a href="opis.html">Opis Html 5</a></li>
+                    <li> <a href="dodatki.html"> Dodatkowe informacjie </a></li>
+                    <li>  <a href="strona.html"> Podstawowy plik html </a></li>
+                    <li>  <a href="encje.html"> Encje </a></li>
+                    <li> <a href="pod_znaki.html"> Podstawowe znaczniki </a></li>
+                    <li> <a href="listy.html"> Listy </a></li>
+                    <li> <a href="tabele.html"> Tabele </a></li>
+                    <li> <a href="a.html"> Hiperłącza</a></li>
+                    <li> <a href="map.html"> Mapa odsyłaczy</a></li>
+                    <li> <a href="strkt.html"> Znaczniki odpowiedzialne za strukture strony</a></li>
+                    <li> <a href="head.html"> Znaczniki umieszczane w headzie </a></li>
+                    <li> <a href="svg.html"> Obrazki wektorowe w html </a></li>
+                    <li> <a href="media.html"> Media </a></li>
+                    <li> <a href="form.html"> Formularze </a></li>
+                    <li> <a href="input.html"> Input </a></li>
+                    <li class="isactive" > <a href="dod_form.html"> Dodatkowe elementy formularzy </a></li>
+
+                </ul>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+               
+            <div class="block">
+                <h2>Powiązanie &lt;label&gt; z &lt;input&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;label&gt; służy do opisania pola formularza &lt;input&gt;.<br><br>
+
+                    Dzięki niemu użytkownik może kliknąć w tekst etykiety, aby aktywować dane pole formularza.<br><br>
+
+                    &lt;label&gt; poprawia wygodę i dostępność formularzy.
+                </p>
+
+                <br>
+
+                <p>
+                    Istnieją dwa sposoby łączenia &lt;label&gt; z &lt;input&gt;:
+                </p>
+
+                <br>
+
+                <p>
+                    1. Przez otoczenie inputa w label:<br><br>
+
+                    <code>
+                        &lt;label&gt;<br>
+                        &nbsp;&nbsp;Imię:<br>
+                        &nbsp;&nbsp;&lt;input type="text"&gt;<br>
+                        &lt;/label&gt;
+                    </code>
+                </p>
+
+                <br>
+
+                <p>
+                    2. Przez atrybut for i id:<br><br>
+
+                    <code>
+                        &lt;label for="imie"&gt;Imię:&lt;/label&gt;<br>
+                        &lt;input type="text" id="imie"&gt;
+                    </code>
+                </p>
+
+                <br>
+
+                <p>
+                    Drugi sposób jest częściej stosowany, ponieważ pozwala oddzielić label od inputa w kodzie HTML.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Elementy formularzy HTML</h2>
+                <br>
+
+                <p>
+                    HTML udostępnia różne elementy formularzy, które pozwalają użytkownikowi wybierać opcje, wpisywać dane oraz grupować pola.<br><br>
+
+                    Do najważniejszych należą: &lt;select&gt;, &lt;optgroup&gt;, &lt;option&gt;, &lt;datalist&gt;, &lt;fieldset&gt; oraz &lt;legend&gt;.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>&lt;select&gt;, &lt;option&gt;, &lt;optgroup&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;select&gt; tworzy listę rozwijaną.<br><br>
+
+                    Wewnątrz niego znajdują się elementy &lt;option&gt;, które są pojedynczymi wyborami.<br><br>
+
+                    &lt;optgroup&gt; służy do grupowania opcji w kategorie.
+                </p>
+
+                <br>
+
+                <p>
+                    Przykład:
+                </p>
+
+                <p>
+                    <code>
+                        &lt;select&gt;<br>
+                        &nbsp;&nbsp;&lt;optgroup label="Owoce"&gt;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;option&gt;Jabłko&lt;/option&gt;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;option&gt;Banan&lt;/option&gt;<br>
+                        &nbsp;&nbsp;&lt;/optgroup&gt;<br>
+                        &lt;/select&gt;
+                    </code>
+                </p>
+
+                <br>
+
+                <p>
+                    Jak się będzie wyświetlało:
+                </p>
+
+                <select>
+                    <optgroup label="Owoce">
+                        <option>Jabłko</option>
+                        <option>Banan</option>
+                    </optgroup>
+                </select>
+            </div>
+
+            <div class="block">
+                <h2>&lt;datalist&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;datalist&gt; tworzy listę podpowiedzi dla pola tekstowego.<br><br>
+
+                    Działa razem z &lt;input&gt; i atrybutem list.
+                </p>
+
+                <br>
+
+                <p>
+                    Przykład:
+                </p>
+
+                <p>
+                    <code>
+                        &lt;input list="miasta"&gt;<br>
+                        &lt;datalist id="miasta"&gt;<br>
+                        &nbsp;&nbsp;&lt;option value="Kraków"&gt;<br>
+                        &nbsp;&nbsp;&lt;option value="Warszawa"&gt;<br>
+                        &lt;/datalist&gt;
+                    </code>
+                </p>
+
+                <br>
+
+                <p>
+                    Jak się będzie wyświetlało:
+                </p>
+
+                <input list="miasta">
+                <datalist id="miasta">
+                    <option value="Kraków">
+                    <option value="Warszawa">
+                </datalist>
+            </div>
+
+            <div class="block">
+                <h2>&lt;fieldset&gt; i &lt;legend&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;fieldset&gt; służy do grupowania elementów formularza.<br><br>
+
+                    &lt;legend&gt; dodaje tytuł tej grupie i opisuje jej zawartość.
+                </p>
+
+                <br>
+
+                <p>
+                    Przykład:
+                </p>
+
+                <p>
+                    <code>
+                        &lt;fieldset&gt;<br>
+                        &nbsp;&nbsp;&lt;legend&gt;Dane użytkownika&lt;/legend&gt;<br>
+                        &nbsp;&nbsp;&lt;label&gt;Imię: &lt;input type="text"&gt;&lt;/label&gt;<br>
+                        &lt;/fieldset&gt;
+                    </code>
+                </p>
+
+                <br>
+
+                <p>
+                    Jak się będzie wyświetlało:
+                </p>
+
+                <fieldset>
+                    <legend>Dane użytkownika</legend>
+                    <label>Imię: <input type="text"></label>
+                </fieldset>
+            </div>
+
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

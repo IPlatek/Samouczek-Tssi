@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_css.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <title>Właściwości odpowiedzialne za układ strony</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Właściwości odpowiedzialne za układ strony</h1>
+            </header>
+
+            <nav>
+                <div>
+                    <ul>
+                        <li ><a href="opis.html">Opis Css</a></li>
+                        <li ><a href="unity.html">Jednostki</a></li>
+                        <li ><a href="pods_wlasciwo.html"> Podstawowe Właściwości</a></li>
+                        <li ><a href="reszt_wlasciwo.html"> Reszta właściwości</a></li>
+                        <li ><a href="background.html"> Właściwości tła</a></li>
+                        <li class="isactive"> <a href="budowa.html"> Właściwości odpowiedzialne za układ strony</a></li>
+                        <li ><a href="sel_proste.html"> Selektory proste </a></li>
+                        <li ><a href="rodz_sel.html"> Rodzaje selktorów </a></li>
+                        <li ><a href="position.html"> Właściwości Pozycjionowania </a></li>
+                        <li ><a href="animacjie.html"> Animacjie w Css </a></li>
+                        <li ><a href="media.html"> Responsywność </a></li>
+                        <li ><a href="prefix.html"> Prefiksy </a></li>
+                    </ul>
+                </div>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+
+
+            <div class="block">
+                <h2>Dlaczego używamy właściwości layoutu w CSS?</h2>
+                <br>
+
+                <p>
+                    Właściwości odpowiedzialne za układ strony (layout) są podstawą tworzenia stron internetowych.<br><br>
+
+                    Bez nich elementy na stronie nie miałyby określonego położenia, rozmiaru ani sposobu zachowania.<br><br>
+
+                    Dzięki takim właściwościom jak <code>display</code>, <code>flex</code>, <code>box-sizing</code>, <code>float</code>, <code>position</code> i innym możemy:<br>
+                    - ustawiać elementy obok siebie lub jeden pod drugim<br>
+                    - tworzyć menu, kolumny i siatki strony<br>
+                    - kontrolować odstępy i rozmiary elementów<br>
+                    - dopasowywać stronę do różnych ekranów (responsywność)<br><br>
+
+                    Bez tych właściwości strona internetowa byłaby tylko jedną długą kolumną tekstu i obrazów bez struktury i układu.<br><br>
+
+                    Dlatego CSS layout jest kluczowy – to on odpowiada za wygląd i organizację całej strony.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość box-sizing</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>box-sizing</code> określa jak liczone są wymiary elementu (szerokość i wysokość).<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>content-box</code> &rarr; domyślne, padding i border są dodawane do rozmiaru elementu<br>
+                    - <code>border-box</code> &rarr; padding i border są wliczane do szerokości i wysokości<br><br>
+
+                    Najczęściej stosuje się:<br>
+                    <code>box-sizing: border-box;</code> dla łatwiejszego układania stron.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość display</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>display</code> określa sposób wyświetlania elementu na stronie.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>block</code> &rarr; element zajmuje całą szerokość (np. &lt;div&gt;)<br>
+                    - <code>inline</code> &rarr; element w jednej linii (np. &lt;span&gt;)<br>
+                    - <code>inline-block</code> &rarr; łączy cechy block i inline<br>
+                    - <code>none</code> &rarr; ukrywa element<br>
+                    - <code>flex</code> &rarr; aktywuje model flexbox<br>
+                    - <code>grid</code> &rarr; aktywuje siatkę CSS
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Flexbox &rarr; justify-content</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>justify-content</code> ustawia rozmieszczenie elementów wzdłuż głównej osi (poziomo domyślnie).<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>flex-start</code> &rarr; elementy od lewej<br>
+                    - <code>flex-end</code> &rarr; elementy od prawej<br>
+                    - <code>center</code> &rarr; wyśrodkowanie<br>
+                    - <code>space-between</code> &rarr; równy odstęp między elementami<br>
+                    - <code>space-around</code> &rarr; odstępy wokół elementów<br>
+                    - <code>space-evenly</code> &rarr; równe odstępy wszędzie
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Flexbox &rarr; align-items</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>align-items</code> ustawia wyrównanie elementów wzdłuż osi poprzecznej.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>stretch</code> &rarr; rozciąga elementy (domyślne)<br>
+                    - <code>flex-start</code> &rarr; góra kontenera<br>
+                    - <code>flex-end</code> &rarr; dół kontenera<br>
+                    - <code>center</code> &rarr; wyśrodkowanie<br>
+                    - <code>baseline</code> &rarr; wyrównanie do linii tekstu
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Flexbox &rarr; flex-direction</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>flex-direction</code> określa kierunek układu elementów.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>row</code> &rarr; poziomo (domyślnie)<br>
+                    - <code>row-reverse</code> &rarr; poziomo od końca<br>
+                    - <code>column</code> &rarr; pionowo<br>
+                    - <code>column-reverse</code> &rarr; pionowo od dołu
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość float</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>float</code> powoduje „opływanie” elementu przez tekst lub inne elementy.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>left</code> &rarr; element po lewej stronie<br>
+                    - <code>right</code> &rarr; element po prawej stronie<br>
+                    - <code>none</code> &rarr; brak opływania<br><br>
+
+                    <b>Uwaga:</b> Dawniej float był używany ale teraz float często powoduje problemy z układem strony, dlatego używa się go rzadziej niż flexbox.<br><br>
+
+                    Aby „wyczyścić” opływanie stosuje się:<br>
+                    - <code>clear: both;</code> &rarr; blokuje opływanie z obu stron
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Właściwość clear</h2>
+                <br>
+
+                <p>
+                    Właściwość <code>clear</code> usuwa wpływ elementów z <code>float</code>.<br><br>
+
+                    Najczęściej używane wartości:<br>
+                    - <code>none</code><br>
+                    - <code>left</code><br>
+                    - <code>right</code><br>
+                    - <code>both</code> &rarr; najczęściej używane (czyści obie strony)
+                </p>
+            </div>          
+
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

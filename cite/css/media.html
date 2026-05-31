@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_css.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <title>Resposywność</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Resposywność</h1>
+            </header>
+
+            <nav>
+                <div>
+                    <ul>
+                        <li ><a href="opis.html">Opis Css</a></li>
+                        <li ><a href="unity.html">Jednostki</a></li>
+                        <li ><a href="pods_wlasciwo.html"> Podstawowe Właściwości</a></li>
+                        <li ><a href="reszt_wlasciwo.html"> Reszta właściwości</a></li>
+                        <li ><a href="background.html"> Właściwości tła</a></li>
+                        <li > <a href="budowa.html"> Właściwości odpowiedzialne za układ strony</a></li>
+                        <li ><a href="sel_proste.html"> Selektory proste </a></li>
+                        <li ><a href="rodz_sel.html"> Rodzaje selktorów </a></li>
+                        <li ><a href="position.html"> Właściwości Pozycjionowania </a></li>
+                        <li ><a href="animacjie.html"> Animacjie w Css </a></li>
+                        <li class="isactive"><a href="media.html"> Responsywność </a></li>
+                        <li ><a href="prefix.html"> Prefiksy </a></li>
+                    </ul>
+                </div>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+
+                <div class="block">
+                    <h2>@media – po co używamy?</h2>
+                    <br>
+
+                    <p>
+                        Reguła <code>@media</code> służy do tworzenia stron responsywnych, czyli takich które dopasowują się do różnych rozdzielczości ekranu (telefon, tablet, komputer).<br><br>
+
+                        Dzięki niej możemy zmieniać wygląd strony w zależności od szerokości ekranu, wysokości, orientacji czy typu urządzenia.<br><br>
+
+                        Najczęściej używa się jej do dostosowania układu strony na telefonach.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Jak działa @media?</h2>
+                    <br>
+
+                    <p>
+                        W <code>@media</code> określamy warunek (np. szerokość ekranu), a w środku zapisujemy CSS, który ma się zmienić.<br><br>
+
+                        Najczęściej używa się <code>max-width</code> i <code>min-width</code>.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        <b>Przykład:</b><br><br>
+
+                        <code>
+                        @media (max-width: 600px) {<br>
+                        &nbsp;&nbsp;body {<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;background: red;<br>
+                        &nbsp;&nbsp;}<br>
+                        }
+                        </code>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>max-width – co oznacza?</h2>
+                    <br>
+
+                    <p>
+                        <code>max-width</code> oznacza „do tej szerokości”.<br><br>
+
+                        Czyli styl działa tylko wtedy, gdy ekran jest mniejszy lub równy podanej wartości.<br><br>
+
+                        Przykład:<br>
+                        <code>@media (max-width: 600px)</code> → dla telefonów i małych ekranów.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>min-width – co oznacza?</h2>
+                    <br>
+
+                    <p>
+                        <code>min-width</code> oznacza „od tej szerokości wzwyż”.<br><br>
+
+                        Czyli styl działa tylko na większych ekranach.<br><br>
+
+                        Przykład:<br>
+                        <code>@media (min-width: 1200px)</code> → dla dużych monitorów.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Co możemy zmieniać w @media?</h2>
+                    <br>
+
+                    <p>
+                        W środku <code>@media</code> możemy zmieniać dowolne właściwości CSS, np.:<br><br>
+
+                        - szerokość elementów (<code>width</code>)<br>
+                        - układ strony (<code>flex-direction</code>)<br>
+                        - wielkość tekstu (<code>font-size</code>)<br>
+                        - marginesy i padding<br>
+                        - ukrywanie elementów (<code>display: none</code>)<br><br>
+
+                        Dzięki temu strona wygląda dobrze na każdym urządzeniu.
+                    </p>
+                </div>
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

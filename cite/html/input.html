@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_html.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_html.png">
+  <title> Znacznik Input</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1> Znacznik Input</h1>
+            </header>
+
+            <nav>
+                <ul>
+                    <li><a href="opis.html">Opis Html 5</a></li>
+                    <li> <a href="dodatki.html"> Dodatkowe informacjie </a></li>
+                    <li> <a href="strona.html"> Podstawowy plik html </a></li>
+                    <li> <a href="encje.html"> Encje </a></li>
+                    <li> <a href="pod_znaki.html"> Podstawowe znaczniki </a></li>
+                    <li> <a href="listy.html"> Listy </a></li>
+                    <li> <a href="tabele.html"> Tabele </a></li>
+                    <li> <a href="a.html"> Hiperłącza</a></li>
+                    <li> <a href="map.html"> Mapa odsyłaczy</a></li>
+                    <li> <a href="strkt.html"> Znaczniki odpowiedzialne za strukture strony</a></li>
+                    <li> <a href="head.html"> Znaczniki umieszczane w headzie </a></li>
+                    <li> <a href="svg.html"> Obrazki wektorowe w html </a></li>
+                    <li> <a href="media.html"> Media </a></li>
+                    <li> <a href="form.html"> Formularze </a></li>
+                    <li class="isactive"> <a href="input.html"> Input </a></li>
+                    <li> <a href="dod_form.html"> Dodatkowe elementy formularzy </a></li>
+                </ul>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+
+                <div class="block">
+                <h2>Znacznik &lt;input&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;input&gt; służy do tworzenia pól formularza, w których użytkownik może wprowadzać dane lub wykonywać określone akcje.<br><br>
+
+                    Rodzaj pola zależy od wartości atrybutu <b>type</b>.<br><br>
+
+                    Jest to jeden z najczęściej używanych elementów formularzy HTML.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Atrybuty znacznika &lt;input&gt;</h2>
+                <br>
+
+                <p>
+                    - type &rarr; określa rodzaj pola<br>
+                    - name &rarr; nazwa pola wysyłana do serwera (wymagane)<br>
+                    - value &rarr; domyślna wartość pola<br>
+                    - placeholder &rarr; podpowiedź wyświetlana w pustym polu<br>
+                    - required &rarr; pole musi zostać wypełnione<br>
+                    - readonly &rarr; pole tylko do odczytu<br>
+                    - disabled &rarr; wyłącza pole formularza<br>
+                    - checked &rarr; domyślnie zaznacza checkbox lub radio<br>
+                    - min &rarr; minimalna wartość<br>
+                    - max &rarr; maksymalna wartość<br>
+                    - step &rarr; określa krok zmiany wartości<br>
+                    - size &rarr; szerokość pola tekstowego w znakach<br>
+                    - maxlength &rarr; maksymalna liczba znaków<br>
+                    - pattern &rarr; wzorzec danych sprawdzany przez formularz<br>
+                    - tabindex &rarr; kolejność przechodzenia klawiszem Tab<br>
+                    - accesskey &rarr; skrót klawiaturowy<br>
+                    - autocomplete &rarr; automatyczne uzupełnianie pola<br>
+                    - autofocus &rarr; automatyczne ustawienie kursora po załadowaniu strony<br>
+                    - multiple &rarr; pozwala wybrać wiele wartości lub plików<br>
+                    - accept &rarr; określa dozwolone typy plików<br>
+                    - list &rarr; łączy pole z elementem &lt;datalist&gt;
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Atrybuty min, max i step</h2>
+                <br>
+
+                <p>
+                    Atrybuty te są najczęściej używane dla pól:<br><br>
+
+                    - type="number"<br>
+                    - type="range"<br>
+                    - type="date"<br><br>
+
+                    min określa wartość minimalną, max wartość maksymalną, a step krok zmiany wartości.
+                </p>
+            </div>
+
+            <div class="block">
+            <h2>Wartości atrybutu type</h2>
+            <br>
+
+            <p>
+                <b>type="text"</b> &rarr; zwykłe jednoliniowe pole tekstowe<br>
+
+                <b>type="password"</b> &rarr; pole hasła, wpisywane znaki są ukrywane<br>
+
+                <b>type="email"</b> &rarr; pole adresu e-mail, przeglądarka sprawdza poprawność formatu<br>
+
+                <b>type="number"</b> &rarr; pole do wprowadzania liczb<br>
+
+                <b>type="range"</b> &rarr; suwak do wyboru wartości z zakresu<br>
+
+                <b>type="tel"</b> &rarr; pole numeru telefonu<br>
+
+                <b>type="url"</b> &rarr; pole adresu URL<br>
+
+                <b>type="date"</b> &rarr; wybór daty z kalendarza<br>
+
+                <b>type="color"</b> &rarr; wybór koloru<br>
+
+                <b>type="checkbox"</b> &rarr; pole wyboru (zaznaczone / niezaznaczone)<br>
+
+                <b>type="radio"</b> &rarr; przycisk opcji, w grupie można wybrać tylko jedną odpowiedź<br>
+
+                <b>type="file"</b> &rarr; wybór pliku z komputera<br>
+
+                <b>type="hidden"</b> &rarr; ukryte pole formularza<br>
+
+                <b>type="submit"</b> &rarr; przycisk wysyłający formularz<br>
+
+                <b>type="reset"</b> &rarr; przycisk przywracający domyślne wartości formularza<br>
+
+                <b>type="button"</b> &rarr; zwykły przycisk<br>
+
+                <b>type="search"</b> &rarr; pole wyszukiwania
+            </p>
+        </div>
+
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

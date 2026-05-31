@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_html.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_html.png">
+  <title>Podstawowe znaczniki</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1> Podstawowe znaczniki</h1>
+            </header>
+
+            <nav>
+                <ul>
+                    <li><a href="opis.html">Opis Html 5</a></li>
+                    <li> <a href="dodatki.html"> Dodatkowe informacjie </a></li>
+                    <li> <a href="strona.html"> Podstawowy plik html </a></li>
+                    <li> <a href="encje.html"> Encje </a></li>
+                    <li   class="isactive" > <a href="pod_znaki.html"> Podstawowe znaczniki </a></li>
+                    <li> <a href="listy.html"> Listy </a></li>
+                    <li> <a href="tabele.html"> Tabele </a></li>
+                    <li> <a href="a.html"> Hiperłącza</a></li>
+                    <li> <a href="map.html"> Mapa odsyłaczy</a></li>
+                    <li> <a href="strkt.html"> Znaczniki odpowiedzialne za strukture strony</a></li>
+                    <li> <a href="head.html"> Znaczniki umieszczane w headzie </a></li>
+                    <li> <a href="svg.html"> Obrazki wektorowe w html </a></li>
+                    <li> <a href="media.html"> Media </a></li>
+                    <li> <a href="form.html"> Formularze </a></li>
+                    <li> <a href="input.html"> Input </a></li>
+                    <li> <a href="dod_form.html"> Dodatkowe elementy formularzy </a></li>
+                </ul>
+                
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+                <div class="block">
+                    <h2> &lt;h1&gt;,&lt;h2&gt;,&lt;h3&gt;,&lt;h4&gt;,&lt;h5&gt;,&lt;h6&gt;</h2>
+                    <br>
+                    <p>
+                    Znaczniki nagłówków HTML (&lt;h1&gt; do &lt;h6&gt;) służą do tworzenia tytułów i podtytułów na stronie internetowej.<br><br>
+
+                    Ich głównym zadaniem jest nadawanie struktury treści — pomagają uporządkować stronę od najważniejszych informacji do mniej ważnych.<br><br>
+
+                    &lt;h1&gt; oznacza najważniejszy nagłówek na stronie (główny tytuł), a &lt;h6&gt; najmniej ważny, używany np. do drobnych sekcji lub opisów.<br><br>
+
+                    Poprawne używanie nagłówków ułatwia czytanie strony oraz jest ważne dla SEO (czyli wyszukiwarek internetowych).<br><br>
+
+                    Nagłówków nie używa się tylko do powiększania tekstu — pełnią one funkcję logicznej struktury dokumentu.
+                    </p>
+                </div>
+
+                <div class="block">
+                <h2>Znacznik &lt;p&gt;</h2>
+                <br>
+                <p>
+                Znacznik &lt;p&gt; służy do tworzenia akapitów tekstu i jest jednym z najczęściej używanych elementów HTML.<br><br>
+
+                Akapity powinny być używane w logicznej kolejności ważności treści — czyli tekst powinien być podzielony na mniejsze, sensowne bloki, które opisują jedną myśl lub temat.<br><br>
+
+                W praktyce oznacza to, że każdy nowy fragment informacji (np. definicja, opis, przykład) powinien znajdować się w osobnym &lt;p&gt;, aby strona była czytelna i uporządkowana.<br><br>
+
+                Po zastosowaniu stylów CSS (np. pliku Mayer.css) wygląd akapitów może być zmieniony — dlatego różnice między nimi nie zawsze są widoczne wizualnie. Wtedy znaczenie &lt;p&gt; jest głównie semantyczne, czyli pomaga przeglądarce i wyszukiwarkom zrozumieć strukturę tekstu.
+                </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;em&gt;</h2>
+                    <br>
+
+                    <p>
+                    Znacznik &lt;em&gt; służy do wyróżniania fragmentu tekstu poprzez nadanie mu większego znaczenia.<br><br>
+
+                    Domyślnie większość przeglądarek wyświetla tekst znajdujący się w znaczniku &lt;em&gt; kursywą, jednak jego głównym zadaniem jest podkreślenie ważności treści, a nie zmiana wyglądu tekstu.<br><br>
+
+                    Znacznik &lt;em&gt; ma znaczenie semantyczne, dzięki czemu przeglądarki, czytniki ekranowe oraz wyszukiwarki internetowe wiedzą, że dany fragment jest szczególnie istotny w kontekście zdania.<br>
+
+                    </p>
+                </div>
+
+                <div class="block">
+                <h2>Znacznik &lt;strong&gt;</h2>
+                <br>
+
+                <p>
+                Znacznik &lt;strong&gt; służy do oznaczania tekstu o szczególnym znaczeniu lub dużej ważności.<br><br>
+
+                Domyślnie większość przeglądarek wyświetla zawartość znacznika &lt;strong&gt; pogrubioną, jednak jego głównym zadaniem jest przekazanie, że dany fragment tekstu jest istotny, a nie jedynie zmiana jego wyglądu.<br><br>
+
+                Znacznik &lt;strong&gt; ma znaczenie semantyczne, dzięki czemu przeglądarki, czytniki ekranowe oraz wyszukiwarki internetowe mogą rozpoznać ważne informacje zawarte na stronie.<br>
+
+                </p>
+                </div>
+
+                <div class="block">
+                <h2>Znacznik &lt;small&gt;</h2>
+                <br>
+
+                <p>
+                Znacznik &lt;small&gt; służy do wyświetlania tekstu mniejszą czcionką niż otaczająca go treść.<br><br>
+
+                Najczęściej jest używany do umieszczania dodatkowych informacji, przypisów, uwag, informacji o prawach autorskich lub komentarzy, które nie są główną częścią treści strony.<br><br>
+
+                Znacznik &lt;small&gt; ma znaczenie semantyczne, ponieważ wskazuje, że zawarty w nim tekst jest mniej istotny od głównej treści dokumentu.<br>
+
+                </p>
+                </div>
+
+                <div class="block">
+                <h2>Znacznik &lt;cite&gt;</h2>
+                <br>
+
+                <p>
+                Znacznik &lt;cite&gt; służy do oznaczania tytułu cytowanego dzieła, takiego jak książka, film, artykuł, obraz, utwór muzyczny czy strona internetowa.<br><br>
+
+                Domyślnie większość przeglądarek wyświetla tekst znajdujący się w znaczniku &lt;cite&gt; kursywą, jednak jego głównym zadaniem jest wskazanie, że dany tekst jest tytułem dzieła lub źródła informacji.<br><br>
+
+                Znacznik &lt;cite&gt; ma znaczenie semantyczne, dzięki czemu przeglądarki oraz wyszukiwarki mogą lepiej zrozumieć strukturę i znaczenie treści na stronie.<br>
+                </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;q&gt;</h2>
+                    <br>
+
+                    <p>
+                    Znacznik &lt;q&gt; służy do oznaczania krótkich cytatów umieszczonych wewnątrz tekstu.<br><br>
+
+                    Przeglądarki automatycznie dodają cudzysłowy wokół treści znajdującej się w znaczniku &lt;q&gt;, dzięki czemu nie trzeba wpisywać ich ręcznie.<br><br>
+
+                    Znacznik &lt;q&gt; ma znaczenie semantyczne, ponieważ informuje przeglądarkę i inne programy, że dany fragment jest cytatem pochodzącym z innego źródła lub wypowiedzi.<br><br>
+
+                    W przypadku dłuższych cytatów zamiast &lt;q&gt; zaleca się używanie znacznika &lt;blockquote&gt;.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;blockquote&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;blockquote&gt; służy do oznaczania dłuższych cytatów pochodzących z innych źródeł.<br><br>
+
+                        Przeglądarki domyślnie formatowały treść wewnątrz &lt;blockquote&gt; jako wciętą, aby wizualnie odróżnić cytat od reszty tekstu.<br><br>
+
+                        Znacznik ten ma znaczenie semantyczne, ponieważ informuje, że dany fragment jest cytatem, co jest ważne dla wyszukiwarek i czytników ekranowych.<br><br>
+
+                        W przeciwieństwie do &lt;q&gt;, który służy do krótkich cytatów w tekście, &lt;blockquote&gt; stosuje się do dłuższych wypowiedzi.<br><br>
+
+                        Można również dodać atrybut cite, aby wskazać źródło cytatu.
+                    </p>
+                </div>
+
+                <div class="block">
+                <h2>Znacznik &lt;code&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;code&gt; służy do oznaczania fragmentów kodu komputerowego w tekście.<br><br>
+
+                    Treść umieszczona w &lt;code&gt; jest wyświetlana najczęściej w czcionce o stałej szerokości (monospace), co ułatwia czytanie kodu.<br><br>
+
+                    Znacznik ten ma znaczenie semantyczne, ponieważ informuje przeglądarkę i inne systemy, że dany fragment to kod źródłowy.<br><br>
+
+                    &lt;code&gt; stosuje się do krótkich fragmentów kodu, np. pojedynczych instrukcji lub nazw funkcji.<br><br>
+
+                    W przypadku większych bloków kodu często łączy się go ze znacznikiem &lt;pre&gt;, aby zachować formatowanie.
+                </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;pre&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;pre&gt; służy do wyświetlania tekstu w formie preformatowanej.<br><br>
+
+                        Oznacza to, że przeglądarka zachowuje wszystkie spacje, tabulatory oraz znaki nowej linii dokładnie tak, jak zostały zapisane w kodzie HTML.<br><br>
+
+                        Dzięki temu &lt;pre&gt; jest często używany do prezentowania kodu źródłowego, ASCII art lub innych treści, gdzie układ znaków ma znaczenie.<br><br>
+
+                        Domyślnie tekst wewnątrz &lt;pre&gt; jest wyświetlany czcionką monospace, co poprawia czytelność kodu.<br><br>
+
+                        Znacznik ten często łączy się ze znacznikiem &lt;code&gt;, aby jednocześnie zachować formatowanie i oznaczyć treść jako kod.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;del&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;del&gt; służy do oznaczania tekstu, który został usunięty lub jest nieaktualny.<br><br>
+
+                        Przeglądarki zazwyczaj wyświetlają taki tekst z przekreśleniem, aby wizualnie pokazać, że został on skreślony.<br><br>
+
+                        Znacznik ten ma znaczenie semantyczne, ponieważ informuje, że dana treść została zmieniona lub usunięta w późniejszej wersji dokumentu.<br><br>
+
+                        Często stosuje się go razem ze znacznikiem &lt;ins&gt;, który oznacza tekst dodany.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;ins&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;ins&gt; służy do oznaczania tekstu, który został dodany do dokumentu.<br><br>
+
+                        Przeglądarki zazwyczaj wyświetlają taki tekst jako podkreślony, aby pokazać, że jest to nowa lub wstawiona treść.<br><br>
+
+                        Znacznik ten ma znaczenie semantyczne, ponieważ informuje, że dana część tekstu została dodana w późniejszej wersji dokumentu.<br><br>
+
+                        Często stosuje się go razem ze znacznikiem &lt;del&gt;, który oznacza tekst usunięty lub zastąpiony.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;br&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;br&gt; służy do łamania linii w tekście.<br><br>
+
+                        Powoduje przejście do nowej linii bez rozpoczynania nowego akapitu.<br><br>
+
+                        Jest to znacznik pusty, co oznacza, że nie posiada znacznika zamykającego.<br><br>
+
+                        Stosuje się go np. w adresach, wierszach poezji lub tam, gdzie potrzebne jest ręczne wymuszenie nowej linii.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;sup&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;sup&gt; służy do oznaczania tekstu w indeksie górnym.<br><br>
+
+                        Tekst zapisany w &lt;sup&gt; jest wyświetlany wyżej niż linia tekstu podstawowego i zazwyczaj w mniejszym rozmiarze.<br><br>
+
+                        Stosuje się go w matematyce (potęgi), jednostkach lub przypisach.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;sub&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;sub&gt; służy do oznaczania tekstu w indeksie dolnym.<br><br>
+
+                        Tekst umieszczony w &lt;sub&gt; jest wyświetlany poniżej linii tekstu podstawowego i w mniejszym rozmiarze.<br><br>
+
+                        Stosuje się go głównie w chemii (wzory chemiczne) oraz matematyce.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;i&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;i&gt; służy do pochylania tekstu (kursywy).<br><br>
+
+                        Współcześnie ma również znaczenie semantyczne i może oznaczać np. wyrazy obce, tytuły lub myśli wewnętrzne.<br><br>
+
+                        Nie jest to tylko styl wizualny, ale także informacja dla przeglądarek i czytników ekranowych.<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Znacznik &lt;b&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;b&gt; służy do pogrubienia tekstu.<br><br>
+
+                        W przeciwieństwie do &lt;strong&gt;, nie nadaje on dodatkowego znaczenia semantycznego, a jedynie zmienia wygląd tekstu.<br><br>
+
+                        Stosuje się go do wyróżnienia fragmentów tekstu, które mają przyciągać uwagę czytelnika.<br>
+                    </p>
+                </div>
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

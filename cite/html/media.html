@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_html.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_html.png">
+  <title>Media</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Media</h1>
+            </header>
+
+            <nav>
+                <ul>
+                    <li><a href="opis.html">Opis Html 5</a></li>
+                    <li> <a href="dodatki.html"> Dodatkowe informacjie </a></li>
+                    <li> <a href="strona.html"> Podstawowy plik html </a></li>
+                    <li> <a href="encje.html"> Encje </a></li>
+                    <li> <a href="pod_znaki.html"> Podstawowe znaczniki </a></li>
+                    <li> <a href="listy.html"> Listy </a></li>
+                    <li> <a href="tabele.html"> Tabele </a></li>
+                    <li> <a href="a.html"> Hiperłącza</a></li>
+                    <li> <a href="map.html"> Mapa odsyłaczy</a></li>
+                    <li> <a href="strkt.html"> Znaczniki odpowiedzialne za strukture strony</a></li>
+                    <li> <a href="head.html"> Znaczniki umieszczane w headzie </a></li>
+                    <li> <a href="svg.html"> Obrazki wektorowe w html </a></li>
+                    <li class="isactive"> <a href="media.html"> Media </a></li>
+                    <li> <a href="form.html"> Formularze </a></li>
+                    <li> <a href="input.html"> Input </a></li>
+                    <li> <a href="dod_form.html"> Dodatkowe elementy formularzy </a></li>
+                </ul>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+            <div class="block">
+                <h2>Media w HTML</h2>
+                <br>
+
+                <p>
+                    Elementy multimedialne w HTML służą do odtwarzania dźwięku, wideo oraz osadzania innych stron internetowych.<br><br>
+
+                    Dzięki nim można dodawać na stronę pliki audio, filmy oraz zewnętrzne treści bezpośrednio w dokumencie HTML.
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Znacznik &lt;audio&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;audio&gt; służy do odtwarzania dźwięku na stronie internetowej.<br><br>
+
+                    Aby audio było widoczne na stronie, należy dodać atrybut <b>controls</b>, który wyświetla panel odtwarzania.<br><br>
+
+                    Dźwięk dodaje się za pomocą znacznika &lt;source&gt;.
+                </p>
+
+                <br>
+
+                <p>
+                    Przykład kodu:
+                    <br><br>
+
+                    <code>
+                        &lt;audio controls&gt;<br>
+                        &nbsp;&nbsp;&lt;source src="plik.mp3" type="audio/mpeg"&gt;<br>
+                        &lt;/audio&gt;
+                    </code>
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Atrybuty audio</h2>
+                <br>
+
+                <p>
+                    - controls &rarr;   wyświetla panel odtwarzania<br>
+                    - autoplay &rarr; automatycznie uruchamia dźwięk po załadowaniu strony<br>
+                    - loop &rarr; powtarza dźwięk w nieskończoność<br>
+                    - preload &rarr; określa sposób ładowania pliku (auto, metadata, none)<br><br>
+
+                    Atrybut type określa format pliku, np.:<br><br>
+
+                    - audio/mpeg &rarr; MP3<br>
+                    - audio/ogg &rarr; OGG<br>
+                    - audio/wav &rarr; WAV<br>
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Znacznik &lt;video&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;video&gt; służy do wyświetlania filmów na stronie internetowej.<br><br>
+
+                    Podobnie jak audio, wymaga atrybutu <b>controls</b>, aby pokazać panel sterowania.<br><br>
+
+                    Można również dodać atrybut <b>poster</b>, który wyświetla obrazek przed uruchomieniem filmu.
+                </p>
+
+                <br>
+
+                <p>
+                    Przykład kodu:
+                    <br><br>
+
+                    <code>
+                        &lt;video controls poster="obraz.jpg"&gt;<br>
+                        &nbsp;&nbsp;&lt;source src="film.mp4" type="video/mp4"&gt;<br>
+                        &lt;/video&gt;
+                    </code>
+                </p>
+            </div>
+
+            <div class="block">
+                <h2>Znacznik &lt;iframe&gt;</h2>
+                <br>
+
+                <p>
+                    Znacznik &lt;iframe&gt; służy do osadzania innych stron internetowych w stronie HTML.<br><br>
+
+                    Dzięki niemu można wyświetlić np. mapy, filmy z YouTube lub inne witryny.<br><br>
+
+                    Jest to tzw. „strona w stronie”.
+                </p>
+
+                <br>
+
+                <p>
+                    Przykład kodu:
+                    <br><br>
+
+                    <code>
+                        &lt;iframe src="https://example.com" width="600" height="400"&gt;&lt;/iframe&gt;
+                    </code>
+                </p>
+            </div>    
+
+
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

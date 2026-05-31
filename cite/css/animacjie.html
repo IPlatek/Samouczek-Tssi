@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_css.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_css.png">
+  <title>Animacjie</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1>Animacjie</h1>
+            </header>
+
+            <nav>
+                <div>
+                    <ul>
+                        <li ><a href="opis.html">Opis Css</a></li>
+                        <li ><a href="unity.html">Jednostki</a></li>
+                        <li ><a href="pods_wlasciwo.html"> Podstawowe Właściwości</a></li>
+                        <li ><a href="reszt_wlasciwo.html"> Reszta właściwości</a></li>
+                        <li ><a href="background.html"> Właściwości tła</a></li>
+                        <li ><a href="budowa.html"> Właściwości odpowiedzialne za układ strony</a></li>
+                        <li ><a href="sel_proste.html"> Selektory proste </a></li>
+                        <li ><a href="rodz_sel.html"> Rodzaje selktorów </a></li>
+                        <li ><a href="position.html"> Właściwości Pozycjionowania </a></li>
+                        <li class="isactive"><a href="animacjie.html"> Animacjie w Css </a></li>
+                        <li ><a href="media.html"> Responsywność </a></li>
+                        <li ><a href="prefix.html"> Prefiksy </a></li>
+                    </ul>
+                </div>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+                <div class="block">
+                    <h2>Animacje w CSS – do czego służą?</h2>
+                    <br>
+
+                    <p>
+                        Animacje w CSS służą do tworzenia ruchu i płynnych zmian elementów na stronie.<br><br>
+
+                        Stosuje się je wtedy, gdy coś ma dziać się samo (bez interakcji użytkownika), np. ładowanie strony, miganie, przesuwanie.<br><br>
+
+                        Do efektów po najechaniu (hover) częściej używa się <code>transform</code> i <code>transition</code>.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>@keyframes – animacje automatyczne</h2>
+                    <br>
+
+                    <p>
+                        <code>@keyframes</code> definiuje przebieg animacji, która działa sama, bez interakcji użytkownika.<br><br>
+                    </p>
+                        <p>
+                            Można to zrobić na dwa sposoby:<br><br>
+
+                            <b>1. from → to</b><br>
+                            <code>
+                            @keyframes animacja {<br>
+                            &nbsp;&nbsp;from { background: red; }<br>
+                            &nbsp;&nbsp;to { background: blue; }<br>
+                            }
+                            </code><br><br>
+
+                            <b>2. procenty</b><br>
+                            <code>
+                            @keyframes animacja {<br>
+                            &nbsp;&nbsp;0% { transform: scale(1); }<br>
+                            &nbsp;&nbsp;50% { transform: scale(1.5); }<br>
+                            &nbsp;&nbsp;100% { transform: scale(1); }<br>
+                            }
+                            </code><br><br>
+
+                            Dzięki temu możemy kontrolować każdy etap animacji.
+                        </p>
+
+                </div>
+
+                <div class="block">
+                    <h2>animation-name</h2>
+                    <br>
+
+                    <p>
+                        Określa nazwę animacji z <code>@keyframes</code>.<br><br>
+
+                        Przykłady wartości:<br>
+                        <code>animation-name: slide;</code><br>
+                        <code>animation-name: bounce;</code><br>
+                        <code>animation-name: fade;</code>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>animation-duration</h2>
+                    <br>
+
+                    <p>
+                        Określa czas trwania animacji.<br><br>
+
+                        Przykłady:<br>
+                        <code>animation-duration: 1s;</code><br>
+                        <code>animation-duration: 2s;</code><br>
+                        <code>animation-duration: 500ms;</code>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>animation-delay</h2>
+                    <br>
+
+                    <p>
+                        Określa opóźnienie startu animacji.<br><br>
+
+                        Przykłady:<br>
+                        <code>animation-delay: 0s;</code><br>
+                        <code>animation-delay: 1s;</code><br>
+                        <code>animation-delay: 2s;</code>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>animation-iteration-count</h2>
+                    <br>
+
+                    <p>
+                        Określa ile razy animacja się powtarza.<br><br>
+
+                        Przykłady:<br>
+                        <code>animation-iteration-count: 1;</code><br>
+                        <code>animation-iteration-count: 3;</code><br>
+                        <code>animation-iteration-count: infinite;</code>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>animation-timing-function</h2>
+                    <br>
+
+                    <p>
+                        Określa sposób przyspieszania animacji.<br><br>
+
+                        Przykłady:<br>
+                        <code>linear</code> – stała prędkość<br>
+                        <code>ease</code> – domyślne wygładzenie<br>
+                        <code>ease-in</code> – wolny start<br>
+                        <code>ease-out</code> – wolne zakończenie<br>
+                        <code>ease-in-out</code> – wolny start i koniec
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>skrót animation</h2>
+                    <br>
+
+                    <p>
+                        Wszystkie właściwości animacji można zapisać w jednej linijce jak np.background:<br><br>
+
+                        <code>animation: name duration timing-function delay iteration-count;</code><br><br>
+
+                        Przykład:<br>
+                        <code>animation: bounce 2s ease-in-out 1s infinite;</code>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>transform – do czego służy?</h2>
+                    <br>
+
+                    <p>
+                        <code>transform</code> służy do zmiany wyglądu elementu przy interakcji użytkownika (najczęściej hover).<br><br>
+
+                        Nie wymaga @keyframes działa resposywnie zależnie od tego co robi użytkownik.
+                    </p>
+
+                    <br>
+                    <p>
+                        Przykłady:
+                        <br><br>
+
+                        <code>transform: rotate(45deg);</code> – obrót<br>
+                        <code>transform: translateX(50px);</code> – przesunięcie<br>
+                        <code>transform: scale(1.2);</code> – powiększenie<br>
+                        <code>transform: scale(-1);</code> – odbicie lustrzane<br>
+                    </p>
+                </div>
+
+
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>

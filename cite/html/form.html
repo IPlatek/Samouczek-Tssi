@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/Mayer.css">
+  <link rel="stylesheet" href="../../css/Podstrony_html.css">
+  <link rel="icon" type="image/jpeg" href="../../img/icon_html.png">
+  <title>Formularze</title>
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+        <input type="checkbox" id="menu-toggle">
+
+            <header>
+                
+                <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+                <h1> Formularze</h1>
+            </header>
+
+            <nav>
+                <ul>
+                    <li><a href="opis.html">Opis Html 5</a></li>
+                    <li> <a href="dodatki.html"> Dodatkowe informacjie </a></li>
+                    <li> <a href="strona.html"> Podstawowy plik html </a></li>
+                    <li> <a href="encje.html"> Encje </a></li>
+                    <li> <a href="pod_znaki.html"> Podstawowe znaczniki </a></li>
+                    <li> <a href="listy.html"> Listy </a></li>
+                    <li> <a href="tabele.html"> Tabele </a></li>
+                    <li> <a href="a.html"> Hiperłącza</a></li>
+                    <li> <a href="map.html"> Mapa odsyłaczy</a></li>
+                    <li> <a href="strkt.html"> Znaczniki odpowiedzialne za strukture strony</a></li>
+                    <li> <a href="head.html"> Znaczniki umieszczane w headzie </a></li>
+                    <li> <a href="svg.html"> Obrazki wektorowe w html </a></li>
+                    <li> <a href="media.html"> Media </a></li>
+                    <li  class="isactive"> <a href="form.html"> Formularze </a></li>
+                    <li> <a href="input.html"> Input </a></li>
+                    <li> <a href="dod_form.html"> Dodatkowe elementy formularzy </a></li>
+                </ul>
+
+
+                <div class="main_web">
+                    <a href="../../index.html">Strona główna</a>
+                </div>
+            </nav>
+
+            <div class="content">
+                <div class="block">
+                    <h2>Znacznik &lt;form&gt;</h2>
+                    <br>
+
+                    <p>
+                        Znacznik &lt;form&gt; służy do tworzenia formularzy na stronach internetowych.<br><br>
+
+                        Formularze umożliwiają użytkownikowi wprowadzanie i wysyłanie danych, np. logowanie, rejestrację lub kontakt.<br><br>
+
+                        Dane z formularza są przesyłane do wskazanego miejsca po jego wysłaniu.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Atrybuty znacznika &lt;form&gt;</h2>
+                    <br>
+
+                    <p>
+                        Najczęściej używane atrybuty:<br><br>
+
+                        - action &rarr; określa adres, do którego zostaną wysłane dane<br>
+                        - method &rarr; określa sposób wysyłania danych (GET lub POST)<br>
+                        - enctype &rarr; określa sposób kodowania danych formularza<br>
+                        - novalidate &rarr; wyłącza sprawdzanie poprawności formularza<br>
+                        - autocomplete &rarr; włącza lub wyłącza automatyczne uzupełnianie pól<br>
+                        - name &rarr; nadaje nazwę formularzowi<br>
+                        - target &rarr; określa gdzie zostanie otwarta odpowiedź serwera<br>
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Atrybut enctype</h2>
+                    <br>
+
+                    <p>
+                        Atrybut enctype (encoding type) określa sposób kodowania danych formularza przed ich wysłaniem na serwer.<br><br>
+
+                        Jest szczególnie ważny podczas przesyłania plików.<br><br>
+
+                        Domyślnie używany jest typ application/x-www-form-urlencoded.
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Rodzaje enctype</h2>
+                    <br>
+
+                    <p>
+                        - application/x-www-form-urlencoded &rarr; domyślne kodowanie formularza, używane dla zwykłych danych tekstowych<br><br>
+
+                        - multipart/form-data &rarr; używane podczas przesyłania plików za pomocą &lt;input type="file"&gt;<br><br>
+
+                        - text/plain &rarr; dane są wysyłane jako zwykły tekst, głównie do celów testowych
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Atrybut method</h2>
+                    <br>
+
+                    <p>
+                        Atrybut method określa sposób wysyłania danych formularza.<br><br>
+
+                        Najczęściej używane wartości to:<br><br>
+
+                        - GET &rarr; dane są widoczne w adresie URL<br>
+                        - POST &rarr; dane są przesyłane w treści żądania i nie są widoczne w adresie
+                    </p>
+                </div>
+
+                <div class="block">
+                    <h2>Przykład formularza</h2>
+                    <br>
+
+                    <p>
+                        Przykładowy kod:
+                    </p>
+
+                    <p>
+                        <code>
+                            &lt;form action="wyslij.php" method="post" autocomplete="on"&gt;<br>
+                            &nbsp;&nbsp; &lt;input type="text" name="test"&gt;<br>
+                            &lt;/form&gt;
+                        </code>
+                    </p>
+                </div>
+
+
+                <p id="podpis">Igor Płatek &copy;</p>
+            </div>
+
+</body>
+</html>
