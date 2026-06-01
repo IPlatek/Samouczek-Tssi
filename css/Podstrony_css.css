@@ -138,12 +138,12 @@ details ul {
     padding: 0;
 }
 
-/* schowany przycisk checkboxa */
+
 #menu-toggle{
     display: none;
 }
 
-/* gdy menu zwinięte */
+
 #menu-toggle:checked ~ nav + .content{
     margin-left: 0;
 }
@@ -286,7 +286,7 @@ details ul {
         margin-top: 115px;
     }
 
-    /* domyślnie menu schowane */
+   
     #menu-toggle:not(:checked) ~ nav{
         width: 0;
         padding: 0;
@@ -298,7 +298,7 @@ details ul {
         width: 100%;
     }
 
-    /* kliknięci3e i  menu otwarte */
+  
     #menu-toggle:checked ~ nav{
         width: 100%;
         padding: 15px;
@@ -326,7 +326,7 @@ details ul {
     height: auto;
     width: 90%;
     background-image: url("../img/tiramisu.jpg");
-    color: #f8f4ef; /* ciepła biel */
+    color: #f8f4ef; 
 }
 
 #static{
